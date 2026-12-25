@@ -1,4 +1,4 @@
-import type { ComponentProps } from 'react';
+import type { ComponentProps, CSSProperties } from 'react';
 import { artOf, bankOf, brandOf } from '../data';
 import { t, tx } from '../lib/i18n';
 import type { Text } from '../data/types';
@@ -17,9 +17,13 @@ export function BankMark({ id }: { id: string }) {
   return logo ? <span className="mark"><img src={'./' + logo} alt="" loading="lazy" /></span> : <span className="mono" style={{ '--b': b.color } as object} aria-hidden="true">{b.code}</span>;
 }
 /* A card in a list: the bank's own picture of it, or the bank's mark when no picture is published */
+/* Every card stands upright. A wide design is turned as a whole, the same way as in the fan. */
+export function CardArt({ src, w, h, alt = '', className = '' }: { src: string; w: number; h: number; alt?: string; className?: string }) {
+  return <span className={`upright ${w > h ? 'turned ' : ''}${className}`} style={{ '--r': Math.min(w, h) / Math.max(w, h) } as CSSProperties}><img src={src} width={w} height={h} alt={alt} loading="lazy" /></span>;
+}
 export function CardMark({ id, bank }: { id: string; bank: string }) {
   const a = artOf(id);
-  return <span className="pic">{a ? <img src={`./cards/s/${id}.webp`} width={a.w} height={a.h} className={a.w > a.h ? '' : 'tall'} alt="" loading="lazy" /> : <BankMark id={bank} />}</span>;
+  return <span className="pic">{a ? <CardArt src={`./cards/s/${id}.webp`} w={a.w} h={a.h} /> : <BankMark id={bank} />}</span>;
 }
 export const Ext = ({ children, ...a }: ComponentProps<'a'>) => <a {...a} target="_blank" rel="noopener">{children}</a>;
 export const List = ({ of, className }: { of: Text[]; className?: string }) => <ul className={className}>{of.map(x => <li key={x.az}>{tx(x)}</li>)}</ul>;

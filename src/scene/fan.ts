@@ -1,7 +1,7 @@
 /* Voice version: one card per bank, held as a fan. It holds still while someone speaks, only the lines behind it move. An answer re-deals it. */
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { T, stage, slab, portrait, shade, fontReady, calm, loadLogos, logoOf, artMap, rimOf, tag, type Face } from './kit';
+import { T, stage, slab, upright, portrait, shade, fontReady, calm, loadLogos, logoOf, artMap, rimOf, tag, type Face } from './kit';
 export type { Face };
 gsap.registerPlugin(ScrollTrigger);
 
@@ -29,8 +29,6 @@ const waves = () => {
   m.frustumCulled = false; m.renderOrder = -1; return { m, u };
 };
 
-/* In the fan every card stands upright. A wide design is turned as a whole, so its left edge is at the top and its logo at the top right. */
-const upright = (g: T.BufferGeometry) => { const uv = g.attributes.uv!; for (let i = 0; i < uv.count; i++) uv.setXY(i, 1 - uv.getY(i), uv.getX(i)); return g; };
 const CW = 2.15, CH = 3.41, R = 13;
 export type Fan = { deal: (list: Face[], first?: boolean) => void; listen: (on: boolean) => void; stir: () => void; close: () => void };
 type Options = { canvas: HTMLCanvasElement; hero: HTMLElement; above: HTMLElement; onPick: (id: string) => void };

@@ -7,7 +7,7 @@ import type { Hit } from '../lib/rank';
 import { cap, CATS, keyFigure, where } from '../lib/words';
 import { Button, More, Pick, Text } from './controls';
 import { Rows } from './Rows';
-import { BankMark, CardMark, Details } from './ui';
+import { BankMark, CardArt, CardMark, Details } from './ui';
 
 const SHORT = 7;
 type Props = { q: Query; hits: Hit[]; asked: boolean; open: { id: string } | null; onChange: (q: Query) => void; onApply: (id: string) => void };
@@ -26,7 +26,7 @@ export function Results({ q, hits, asked, open, onChange, onApply }: Props) {
       <Refine q={q} onChange={n => { reset(); onChange(n); }} /></div>
     <div>{best ? <>
       <article className={'best' + (art ? ' shown' : '')} data-offer={best.item.id}>
-        {art && <img key={best.item.id} className={'art' + (art.w > art.h ? '' : ' tall')} src={art.src} width={art.w} height={art.h} alt={t(`${bankOf(best.item.bank).name} ${tx(best.item.name)} kartının görünüşü`, `The ${bankOf(best.item.bank).name} ${tx(best.item.name)} card`)} />}
+        {art && <CardArt key={best.item.id} className="art" {...art} alt={t(`${bankOf(best.item.bank).name} ${tx(best.item.name)} kartının görünüşü`, `The ${bankOf(best.item.bank).name} ${tx(best.item.name)} card`)} />}
         <div className="fig"><b className={k ? '' : 'nm'}>{k ? k[0] : tx(best.item.name)}</b>{k && <span>{k[1]}</span>}{extra(best) && <span>{extra(best)}</span>}</div>
         <div className="who"><BankMark id={best.item.bank} /><div><h3>{bankOf(best.item.bank).name}</h3><p>{tx(best.item.name)}</p></div></div>
         <Details h={best} />{apply(best)}

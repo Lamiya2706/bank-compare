@@ -28,6 +28,8 @@ function studio(gl: T.WebGLRenderer) {
   const p = new T.PMREMGenerator(gl), t = p.fromScene(s, .03).texture; p.dispose(); return t;
 }
 
+/* Every card stands upright. A wide design is turned as a whole, so its left edge is at the top and its logo at the top right. */
+export const upright = (g: T.BufferGeometry) => { const uv = g.attributes.uv!; for (let i = 0; i < uv.count; i++) uv.setXY(i, 1 - uv.getY(i), uv.getX(i)); return g; };
 /* Rounded slab lying in XY with 0..1 UVs on its faces. Material 0 = faces, 1 = edge. */
 export function slab(w: number, h: number, r: number, d: number) {
   const x = w / 2, y = h / 2, s = new T.Shape();
