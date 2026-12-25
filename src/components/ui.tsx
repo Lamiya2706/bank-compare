@@ -3,7 +3,7 @@ import { bankOf, brandOf } from '../data';
 import { t, tx } from '../lib/i18n';
 import type { Text } from '../data/types';
 import type { Hit } from '../lib/rank';
-import { facts, host, sourceLine } from '../lib/words';
+import { facts, host, smallPrint, sourceLine } from '../lib/words';
 
 const ICON = {
   mic: <><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></>, search: <><circle cx="11" cy="11" r="6.5" /><path d="m16 16 5 5" /></>,
@@ -18,7 +18,7 @@ export function BankMark({ id }: { id: string }) {
 }
 export const Ext = ({ href, children, className }: { href: string; children: ReactNode; className?: string }) => <a href={href} className={className} target="_blank" rel="noopener">{children}</a>;
 export const List = ({ of, className }: { of: Text[]; className?: string }) => <ul className={className}>{of.map(x => <li key={x.az}>{tx(x)}</li>)}</ul>;
-export const Source = ({ i }: { i: { src: string; checked: string | null; bank: string } }) =>
+export const Source = ({ i }: { i: { src: string; checked: string | null; bank: string; sourceType?: string } }) =>
   <p className="src">{t('Mənbə', 'Source')}: <Ext href={i.src}>{host(i.src)}</Ext>, {sourceLine(i)}. <Ext href={bankOf(i.bank).site}>{t('Bankın saytı', "Bank's website")}</Ext></p>;
 
 export function Details({ h }: { h: Hit }) {
@@ -27,7 +27,7 @@ export function Details({ h }: { h: Hit }) {
     {f.length > 0 && <dl className="facts">{f.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>}
     {h.kind === 'deposit' && h.item.rates.length > 0 && <dl className="facts terms">{h.item.rates.map(r => <div key={r.months}><dt>{r.months} {t('ay', 'mo')}</dt><dd>{String(r.rate).replace('.', t(',', '.'))}%</dd></div>)}</dl>}
     {benefits.length > 0 && <><h4>{t('Üstünlüklər', 'Benefits')}</h4><List of={benefits} className="ticks" /></>}
-    <p className="needs">{h.kind !== 'deposit' && (req.length ? <><b>{t('Tələblər', 'Requirements')}:</b> {req.map(x => tx(x)).join(', ')}. </> : t('Tələbləri mənbəmiz göstərmir, bankdan dəqiqləşdirin. ', 'Our source doesn’t list the requirements. Check with the bank. '))}{i.note ? tx(i.note).replace(/\.?$/, '.') : ''}</p>
+    <p className="needs">{h.kind !== 'deposit' && (req.length ? <><b>{t('Tələblər', 'Requirements')}:</b> {req.map(x => tx(x)).join(', ')}. </> : t('Tələbləri mənbəmiz göstərmir, bankdan dəqiqləşdirin. ', 'Our source doesn’t list the requirements. Check with the bank. '))}{h.kind === 'card' ? smallPrint(h.item) : i.note ? tx(i.note).replace(/\.?$/, '.') : ''}</p>
     <Source i={i} />
   </>;
 }

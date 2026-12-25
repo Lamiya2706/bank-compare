@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import type { Campaign, Card } from '../src/data/types';
+import type { Deposit, Campaign, Card } from '../src/data/types';
 import { daysLeft, stateOf } from '../src/lib/campaigns';
 import { finOk, parse, phoneOk } from '../src/lib/parse';
-import { monthly, monthlyCashback, rank } from '../src/lib/rank';
+import { depositRate, monthly, monthlyCashback, rank } from '../src/lib/rank';
 
 describe('understanding a request', () => {
   it.each([
@@ -41,9 +41,18 @@ describe('cashback calculator', () => {
     expect(monthlyCashback(c, { fuel: 1000, transport: 100 }).sum).toBe(20);
   });
   it('gives chosen categories to three at most, and ignores partner rates', () => {
-    const c = card({ cashback: [{ category: 'pick', rate: 3, min: null, note: null }, { category: 'partner', rate: 30, min: null, note: null }] });
+    const c = card({ cashback: [{ category: 'pick', rate: 3, min: null, note: null, of: ['fuel', 'grocery', 'restaurant', 'clothing'] }, { category: 'partner', rate: 30, min: null, note: null }] });
     expect(monthlyCashback(c, { fuel: 100, grocery: 100, restaurant: 100, clothing: 100 }).sum).toBe(9);
   });
+});
+
+describe('deposit rate for a term', () => {
+  const d = { rates: [{ months: 12, rate: 10 }, { months: 24, rate: 10.5 }], rateMax: 10.5 } as unknown as Deposit;
+  it('uses the exact term, then the nearest shorter one', () => {
+    expect(depositRate(d, 24)).toEqual({ rate: 10.5, exact: true });
+    expect(depositRate(d, 18)).toEqual({ rate: 10, exact: true, from: 12 });
+  });
+  it('says so when only the highest rate is known', () => expect(depositRate({ ...d, rates: [] }, 12)).toEqual({ rate: 10.5, exact: false }));
 });
 
 describe('campaign dates', () => {

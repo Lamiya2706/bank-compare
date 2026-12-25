@@ -1,11 +1,11 @@
 /* Which products serve a request, best first. Products that cannot serve it are left out. No DOM here. */
-import { data } from '../data';
+import { BEST_OF_PACKAGES, data } from '../data';
 import type { Card, Deposit, Loan } from '../data/types';
 import type { Query } from './parse';
 
 export type Hit =
   | { kind: 'loan'; item: Loan; score: number; pay?: number }
-  | { kind: 'deposit'; item: Deposit; score: number; rate: number; exact: boolean; gain?: number }
+  | { kind: 'deposit'; item: Deposit; score: number; rate: number; exact: boolean; from?: number; gain?: number }
   | { kind: 'card'; item: Card; score: number; cb?: CardRate | null };
 export type CardRate = { rate: number; how: string; min: number | null };
 
@@ -16,7 +16,7 @@ export function cashbackFor(c: Card, purpose?: string | null): CardRate | null {
   const get = (k: string) => c.cashback.find(x => x.category === k), as = (x: { rate: number; min: number | null } | undefined, how: string) => x ? { rate: x.rate, how, min: x.min } : null;
   if (purpose) {
     const pick = get('pick');
-    return as(get(purpose), purpose) ?? (pick && (!pick.of || pick.of.includes(purpose)) ? as(pick, 'pick') : null) ?? as(get('any'), 'any');
+    return as(get(purpose), purpose) ?? (pick?.of?.includes(purpose) ? as(pick, 'pick') : null) ?? as(get('any'), 'any');
   }
   const best = c.cashback.filter(x => x.category !== 'partner').sort((a, b) => b.rate - a.rate)[0];
   return as(get('any'), 'any') ?? as(get('pick'), 'pick') ?? as(best, best?.category) ?? as(get('partner'), 'partner');
@@ -26,10 +26,12 @@ export const hasTag = (c: Card, tag: string) => tag === 'travel' ? !!c.miles || 
 /* A card we know by name only */
 export const isBare = (c: Card) => !c.fee && !c.cashback.length && !c.miles && !c.credit && !c.benefits.length;
 
-/* Published rate for a term: the exact one, or the bank's highest when terms are not broken down */
-export function depositRate(d: Deposit, term?: number | null) {
+/* Published rate for a term: the exact one, else the one for the nearest shorter term, else the bank's highest when terms are not broken down */
+export function depositRate(d: Deposit, term?: number | null): { rate: number; exact: boolean; from?: number } | null {
   const exact = term ? d.rates.find(r => r.months === term) : null;
   if (exact) return { rate: exact.rate, exact: true };
+  const shorter = term ? d.rates.filter(r => r.months < term).sort((a, b) => b.months - a.months)[0] : null;
+  if (shorter) return { rate: shorter.rate, exact: true, from: shorter.months };
   const max = d.rateMax ?? (d.rates.length ? Math.max(...d.rates.map(r => r.rate)) : null);
   return max == null ? null : { rate: max, exact: false };
 }
@@ -45,9 +47,10 @@ export function rank(q: Query): Hit[] {
   }
   if (q.cat === 'deposit') for (const d of data.deposits) {
     const r = depositRate(d, q.term), [lo, hi] = depositMonths(d);
-    if (d.currency !== (q.cur ?? 'AZN') || !r || (q.online && !d.online) || (q.amount && d.minAmount && q.amount < d.minAmount)) continue;
+    if (d.currency !== (q.cur ?? 'AZN') || !r || (q.online && !d.online) || (q.amount && d.minAmount && q.amount < d.minAmount) || (q.amount && d.maxAmount && q.amount > d.maxAmount)) continue;
     if (q.term && ((lo && q.term < lo) || (hi && q.term > hi))) continue;
-    out.push({ kind: 'deposit', item: d, ...r, score: r.rate + (d.online ? .01 : 0), gain: q.amount ? q.amount * r.rate / 100 * (q.term ?? 12) / 12 : undefined });
+    out.push({ kind: 'deposit', item: d, ...r, // An "up to" rate may be lower for this term, so it goes below banks that publish the rate
+      score: r.rate - (r.exact || !q.term ? 0 : 2) + (d.online ? .01 : 0), gain: q.amount ? q.amount * r.rate / 100 * (q.term ?? 12) / 12 : undefined });
   }
   if (q.cat === 'debit' || q.cat === 'credit') for (const c of data.cards) {
     if ((c.type === 'debit') !== (q.cat === 'debit') || (q.free && c.fee?.amount !== 0)) continue;
@@ -71,8 +74,10 @@ export function rank(q: Query): Hit[] {
    "choose your categories" cards are given the three best allowed categories, partner-only cashback is left out. */
 export function monthlyCashback(c: Card, spend: Record<string, number>) {
   const own = new Map(c.cashback.map(x => [x.category, x.min ?? x.rate])), top = new Map(c.cashback.map(x => [x.category, x.cap ?? Infinity])), any = own.get('any') ?? 0, pick = c.cashback.find(x => x.category === 'pick');
-  const rows = Object.entries(spend).filter(([, v]) => v > 0).map(([k, v]) => ({ k, v, r: own.get(k) ?? any }));
-  if (pick) rows.filter(x => (!pick.of || pick.of.includes(x.k)) && pick.rate > x.r).sort((a, b) => b.v - a.v).slice(0, 3).forEach(x => { x.r = pick.min ?? pick.rate; });
+  const rows = Object.entries(spend).filter(([, v]) => v > 0).map(([k, v]) => ({ k, v, r: pick?.of?.includes(k) ? any : own.get(k) ?? any }));
+  // A "pick" card whose source does not say what can be picked earns nothing here: we can't tell what it would return
+  if (pick?.of) rows.filter(x => pick.of!.includes(x.k)).map(x => ({ x, r: own.get(x.k) ?? pick.min ?? pick.rate })).filter(y => y.r > y.x.r).sort((a, b) => b.x.v * b.r - a.x.v * a.r).slice(0, 3).forEach(y => { y.x.r = y.r; });
+  if (BEST_OF_PACKAGES.has(c.id)) rows.sort((a, b) => b.v * b.r - a.v * a.r).slice(1).forEach(x => { x.r = any; });
   const back = (x: { k: string; v: number; r: number }) => Math.min(x.v * x.r / 100, top.get(x.k) ?? Infinity);
   const sum = rows.reduce((a, x) => a + back(x), 0), cap = c.cashbackCap?.period === 'month' ? c.cashbackCap.amount : null;
   return { sum: cap != null ? Math.min(sum, cap) : sum, capped: cap != null && sum > cap, cap, perCategory: c.cashback.some(x => x.cap != null) };

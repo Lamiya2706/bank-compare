@@ -9,10 +9,10 @@ export const daysLeft = (end: string, on = today()) => Math.round((Date.parse(en
 export const showable = (on = today()) => data.campaigns.filter(c => ['live', 'soon'].includes(stateOf(c, on)));
 
 /* The campaign space at the top shows one card: the one with the most to say. No bank pays for it. */
-export function spotlight(on = today()): { card: Card; live: Campaign[]; past: Campaign | null } | null {
+export function spotlight(on = today()): { card: Card; live: Campaign[]; past: Campaign[] } | null {
   const best = data.cards.map(card => ({ card, live: showable(on).filter(c => c.cards.includes(card.id)) })).filter(x => x.live.length && x.card.benefits.length)
     .sort((a, b) => b.live.length * 3 + b.card.benefits.length - a.live.length * 3 - a.card.benefits.length)[0];
   if (!best) return null;
-  const past = data.campaigns.filter(c => c.cards.includes(best.card.id) && stateOf(c, on) === 'over').sort((a, b) => (b.end ?? '').localeCompare(a.end ?? ''))[0];
-  return { ...best, past: past ?? null };
+  const past = data.campaigns.filter(c => c.cards.includes(best.card.id) && stateOf(c, on) === 'over').sort((a, b) => (b.end ?? '').localeCompare(a.end ?? ''));
+  return { ...best, past: past.slice(0, 2) };
 }

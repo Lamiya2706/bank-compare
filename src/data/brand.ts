@@ -6,6 +6,7 @@ export const BRAND: Record<string, { code: string; color: string }> = {
   xalq: { code: 'X', color: '#0a7a3d' },
   atb: { code: 'AT', color: '#b01e3c' },
   unibank: { code: 'U', color: '#6a3fb5' },
+  leobank: { code: 'L', color: '#26262b' },
   respublika: { code: 'R', color: '#00778b' },
   access: { code: 'Ac', color: '#a8456b' },
   yelo: { code: 'Y', color: '#8a6a00' },

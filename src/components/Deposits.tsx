@@ -3,6 +3,7 @@ import { bankOf, data } from '../data';
 import { money, months, pct, t, tx } from '../lib/i18n';
 import { useReorder } from '../lib/motion';
 import { depositMonths, rank } from '../lib/rank';
+import { keyFigure } from '../lib/words';
 import { Light } from './Light';
 import { BankMark, Details, Icon } from './ui';
 
@@ -21,7 +22,7 @@ export function Deposits() {
     </div>
     {best ? <p className="lead" role="status">{t(`${money(amount, cur)} ${months(term)} üçün ən yüksək faiz: `, `Highest rate for ${money(amount, cur)} over ${months(term)}: `)}<b>{bankOf(best.item.bank).name}, {pct(best.rate)}</b>{best.gain ? t(`, gəlir ${best.exact ? '' : 'ən çoxu '}${money(best.gain, cur)}.`, `, earning ${best.exact ? '' : 'up to '}${money(best.gain, cur)}.`) : '.'}</p> : <p className="empty">{t('Bu şərtlərə uyğun əmanət yoxdur. Məbləği və ya müddəti dəyişin.', 'No deposit fits. Change the amount or the term.')}</p>}
     <div className="list" ref={list}>{rows.map(h => <details key={h.item.id} data-row={h.item.id}><summary><BankMark id={h.item.bank} /><p><b>{bankOf(h.item.bank).name}</b><span>{tx(h.item.name)}{h.item.online ? t(', onlayn', ', online') : ''}</span></p>
-      <p className="earn">{h.gain ? <><b>+{money(h.gain, cur)}</b><span>{months(term)}</span></> : null}</p><p className="k"><b>{pct(h.rate)}</b><span>{h.exact ? t('illik', 'a year') : t('illik, ən çoxu', 'a year at most')}</span></p><Icon n="down" /></summary>
+      <p className="earn">{h.gain ? <><b>+{money(h.gain, cur)}</b><span>{months(term)}</span></> : null}</p><p className="k"><b>{pct(h.rate)}</b><span>{keyFigure(h)![1]}</span></p><Icon n="down" /></summary>
       <div className="more"><Details h={h} /></div></details>)}</div>
     {hits.length > rows.length && <button type="button" className="all" onClick={() => setMore(true)}>{t(`Qalan ${hits.length - rows.length} əmanət`, `${hits.length - rows.length} more deposits`)}</button>}
     <p className="demo">{t('Gəlir sadə faizlə, vergi nəzərə alınmadan hesablanır. «Ən çoxu» yazılan yerdə mənbə faizi müddətlər üzrə ayırmır, sizin müddət üçün aşağı ola bilər.', 'Earnings use simple interest before tax. Where it says “at most”, the source doesn’t split the rate by term, so yours may be lower.')} {(() => { const known = hits.filter(h => depositMonths(h.item)[0] != null).length; return known < hits.length ? t('Bəzi əmanətlərin müddəti göstərilməyib.', 'Some deposits don’t publish their terms.') : ''; })()}</p>
