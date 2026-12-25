@@ -17,9 +17,9 @@ export function BankMark({ id }: { id: string }) {
   return logo ? <span className="mark"><img src={'./' + logo} alt="" loading="lazy" /></span> : <span className="mono" style={{ '--b': b.color } as object} aria-hidden="true">{b.code}</span>;
 }
 /* A card in a list: the bank's own picture of it, or the bank's mark when no picture is published */
-/* Every card stands upright. A wide design is turned as a whole, the same way as in the fan. */
+/* Outside the fan every card lies flat. An upright design is turned as a whole, so its top edge is on the left. */
 export function CardArt({ src, w, h, alt = '', className = '' }: { src: string; w: number; h: number; alt?: string; className?: string }) {
-  return <span className={`upright ${w > h ? 'turned ' : ''}${className}`} style={{ '--r': Math.min(w, h) / Math.max(w, h) } as CSSProperties}><img src={src} width={w} height={h} alt={alt} loading="lazy" /></span>;
+  return <span className={`lying ${h > w ? 'turned ' : ''}${className}`} style={{ '--r': Math.min(w, h) / Math.max(w, h) } as CSSProperties}><img src={src} width={w} height={h} alt={alt} loading="lazy" /></span>;
 }
 export function CardMark({ id, bank }: { id: string; bank: string }) {
   const a = artOf(id);
