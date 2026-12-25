@@ -1,0 +1,4656 @@
+{
+ "meta": {
+  "version": 1,
+  "checked": "2026-12-25"
+ },
+ "banks": [
+  {
+   "id": "kapital",
+   "name": "Kapital Bank",
+   "site": "https://birbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://birbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb",
+   "name": "ABB",
+   "site": "https://abb-bank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://abb-bank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "pasha",
+   "name": "PAŞA Bank",
+   "site": "https://pashabank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://pashabank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "xalq",
+   "name": "Xalq Bank",
+   "site": "https://xalqbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://xalqbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "atb",
+   "name": "Azər Türk Bank",
+   "site": "https://atb.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://atb.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "unibank",
+   "name": "Unibank",
+   "site": "https://unibank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://unibank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "respublika",
+   "name": "Bank Respublika",
+   "site": "https://bankrespublika.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://bankrespublika.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "access",
+   "name": "AccessBank",
+   "site": "https://accessbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://accessbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "yelo",
+   "name": "Yelo Bank",
+   "site": "https://yelo.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://yelo.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bob",
+   "name": "Bank of Baku",
+   "site": "https://bankofbaku.com",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://bankofbaku.com",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ziraat",
+   "name": "Ziraat Bank",
+   "site": "https://ziraatbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://ziraatbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rabita",
+   "name": "Rabitəbank",
+   "site": "https://rabitabank.com",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://rabitabank.com",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "yapi",
+   "name": "Yapı Kredi",
+   "site": "https://yapikredi.com.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://yapikredi.com.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "asb",
+   "name": "ASB Bank",
+   "site": "https://asb.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://asb.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "turan",
+   "name": "TuranBank",
+   "site": "https://turanbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://turanbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "premium",
+   "name": "Premium Bank",
+   "site": "https://premiumbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://premiumbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "express",
+   "name": "Expressbank",
+   "site": "https://expressbank.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://expressbank.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "afb",
+   "name": "AFB Bank",
+   "site": "https://afb.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://afb.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vtb",
+   "name": "VTB (Azərbaycan)",
+   "site": "https://vtb.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://vtb.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "avrasiya",
+   "name": "Bank Avrasiya",
+   "site": "https://bankavrasiya.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://bankavrasiya.az",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "melli",
+   "name": "Bank Melli Iran (Bakı)",
+   "site": "https://bmibaku.az",
+   "logo": null,
+   "logoUrl": null,
+   "src": "https://bmibaku.az",
+   "checked": "2026-12-25"
+  }
+ ],
+ "cards": [
+  {
+   "id": "p55",
+   "bank": "kapital",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Birbank Cashback",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [],
+   "cashbackCap": {
+    "amount": 50,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "İlk 2 kart pulsuz, sonra 15 ₼. Faizlər tətbiqdə görünür",
+    "en": "First 2 cards free, then 15 ₼. Rates are shown in the app"
+   }
+  },
+  {
+   "id": "p56",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Birbank Miles Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Alışa görə mil",
+    "en": "Miles on purchases"
+   }
+  },
+  {
+   "id": "p57",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "TəhsilPlus",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p58",
+   "bank": "abb",
+   "src": "https://onlaynkredit.az/kartlar",
+   "checked": null,
+   "type": "debit",
+   "name": "Tam DigiCard",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 10,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p59",
+   "bank": "unibank",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "UCard",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "grocery",
+     "rate": 5,
+     "min": 1.5,
+     "note": null,
+     "cap": 20
+    },
+    {
+     "category": "restaurant",
+     "rate": 4,
+     "min": 2,
+     "note": null,
+     "cap": 20
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Hər kateqoriyada ayda 20 ₼-dək. Paketdən asılıdır",
+    "en": "Up to 20 ₼ a month per category. Depends on package"
+   }
+  },
+  {
+   "id": "p60",
+   "bank": "yelo",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Yelo Digital Kart",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "grocery",
+     "rate": 3,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 3,
+     "min": 1.5,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 3,
+     "min": 1.5,
+     "note": null
+    },
+    {
+     "category": "transport",
+     "rate": 20,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 140,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "20% yalnız Azparking üçündür",
+    "en": "20% is for Azparking only"
+   }
+  },
+  {
+   "id": "p61",
+   "bank": "access",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "myCard White",
+   "networks": [],
+   "fee": {
+    "amount": 15,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "pick",
+     "rate": 3,
+     "min": null,
+     "note": null,
+     "of": [
+      "grocery",
+      "restaurant",
+      "clothing",
+      "cinema"
+     ]
+    }
+   ],
+   "cashbackCap": {
+    "amount": 100,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Ayda 3 kateqoriya seçirsiniz",
+    "en": "You choose 3 categories a month"
+   }
+  },
+  {
+   "id": "p62",
+   "bank": "access",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "myCard Black",
+   "networks": [],
+   "fee": {
+    "amount": 200,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "pick",
+     "rate": 3,
+     "min": null,
+     "note": null,
+     "of": [
+      "grocery",
+      "restaurant",
+      "clothing",
+      "cinema"
+     ]
+    }
+   ],
+   "cashbackCap": {
+    "amount": 100,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p63",
+   "bank": "access",
+   "src": "https://kredit-kalkulyatoru.com/banklar/accessbank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "myCard Junior",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p64",
+   "bank": "respublika",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Mastercard Neo Standard",
+   "networks": [],
+   "fee": {
+    "amount": 10,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "utilities",
+     "rate": 1.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "grocery",
+     "rate": 2.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 3.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 3.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "any",
+     "rate": 1,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 200,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "İllik haqq 10 ₼",
+    "en": "10 ₼ a year"
+   }
+  },
+  {
+   "id": "p65",
+   "bank": "respublika",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Mastercard Neo Premium",
+   "networks": [],
+   "fee": {
+    "amount": 40,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "utilities",
+     "rate": 1.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "grocery",
+     "rate": 2.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 3.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 3.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "any",
+     "rate": 1,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 300,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "İllik haqq 40 ₼",
+    "en": "40 ₼ a year"
+   }
+  },
+  {
+   "id": "p66",
+   "bank": "rabita",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Kartmane Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "grocery",
+     "rate": 1,
+     "min": 0.5,
+     "note": null
+    },
+    {
+     "category": "utilities",
+     "rate": 1,
+     "min": 0.5,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 1,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 3,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "electronics",
+     "rate": 3,
+     "min": 2,
+     "note": null
+    },
+    {
+     "category": "cinema",
+     "rate": 10,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 200,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Yuxarı faiz telefonla ödənişdədir",
+    "en": "Top rate is for phone payments"
+   }
+  },
+  {
+   "id": "p67",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Kartmane Junior",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p68",
+   "bank": "bob",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Digital Bolkart",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "fuel",
+     "rate": 5,
+     "min": null,
+     "note": null,
+     "cap": 15
+    },
+    {
+     "category": "grocery",
+     "rate": 5,
+     "min": null,
+     "note": null,
+     "cap": 15
+    },
+    {
+     "category": "transport",
+     "rate": 25,
+     "min": null,
+     "note": null,
+     "cap": 5
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "SOCAR, Azpetrol, Araz və Bravo. Yanacaq və market üzrə ayda 15 ₼-dək, nəqliyyat 5 ₼-dək",
+    "en": "SOCAR, Azpetrol, Araz and Bravo. Up to 15 ₼ a month each for fuel and groceries, 5 ₼ for transport"
+   }
+  },
+  {
+   "id": "p69",
+   "bank": "bob",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Bolkart Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "pick",
+     "rate": 1.5,
+     "min": null,
+     "note": null,
+     "of": [
+      "fuel",
+      "grocery",
+      "restaurant",
+      "clothing"
+     ]
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Ayda 3-dək seçim",
+    "en": "Up to 3 choices a month"
+   }
+  },
+  {
+   "id": "p70",
+   "bank": "afb",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Mono Debet",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "grocery",
+     "rate": 1.25,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 1.5,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 2,
+     "min": 1.5,
+     "note": null
+    },
+    {
+     "category": "utilities",
+     "rate": 0.75,
+     "min": 0.5,
+     "note": null
+    },
+    {
+     "category": "cinema",
+     "rate": 10,
+     "min": 5,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 150,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Rəqəmsal kart pulsuzdur",
+    "en": "The digital card is free"
+   }
+  },
+  {
+   "id": "p71",
+   "bank": "atb",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "atb kart",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "fuel",
+     "rate": 6,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "grocery",
+     "rate": 6,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "online",
+     "rate": 6,
+     "min": 1,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 6,
+     "min": 1,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 60,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Kateqoriyada 150 ₼-dək 1%, 300 ₼-dək 3%, sonra 6%. Fiziki kart 15 ₼",
+    "en": "1% to 150 ₼ per category, 3% to 300 ₼, then 6%. Plastic card 15 ₼"
+   }
+  },
+  {
+   "id": "p72",
+   "bank": "xalq",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "XalqKart CASHBACK",
+   "networks": [],
+   "fee": {
+    "amount": 15,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "any",
+     "rate": 2,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 300,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "3 ilə 15 ₼",
+    "en": "15 ₼ for 3 years"
+   }
+  },
+  {
+   "id": "p73",
+   "bank": "xalq",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "XalqKart PETROL",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "fuel",
+     "rate": 3,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Yanacaq bonusu kimi verilir, nağdlaşmır",
+    "en": "Paid as fuel points, not cash"
+   }
+  },
+  {
+   "id": "p74",
+   "bank": "express",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": "Expresso Standard",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 30,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p75",
+   "bank": "pasha",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "debit",
+   "name": {
+    "az": "Maaş kartı",
+    "en": "Salary card"
+   },
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "any",
+     "rate": 0.5,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "İşəgötürənin maaş layihəsi ilə",
+    "en": "Through your employer's payroll"
+   }
+  },
+  {
+   "id": "p76",
+   "bank": "kapital",
+   "src": "https://onlaynkredit.az/kartlar",
+   "checked": null,
+   "type": "credit",
+   "name": "Birbank Taksit",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 30,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 63,
+    "limitMin": null,
+    "limitMax": 20000,
+    "installmentMonthsMax": 24
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p77",
+   "bank": "kapital",
+   "src": "https://onlaynkredit.az/kartlar",
+   "checked": null,
+   "type": "credit",
+   "name": "Birbank Star",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": null,
+    "limitMin": null,
+    "limitMax": 30000,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p78",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Birbank Miles Taksit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Alışa görə mil",
+    "en": "Miles on purchases"
+   }
+  },
+  {
+   "id": "p79",
+   "bank": "abb",
+   "src": "https://onlaynkredit.az/kartlar",
+   "checked": null,
+   "type": "credit",
+   "name": "TamKart Classic",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 20,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 60,
+    "limitMin": 300,
+    "limitMax": 30000,
+    "installmentMonthsMax": 24
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p80",
+   "bank": "unibank",
+   "src": "https://onlaynkredit.az/kartlar",
+   "checked": null,
+   "type": "credit",
+   "name": "UCard Kredit",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 72,
+    "limitMin": null,
+    "limitMax": 30000,
+    "installmentMonthsMax": 24
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p81",
+   "bank": "yelo",
+   "src": "https://www.yelo.az/en/individuals/cards/yelo-loan-card",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Yelo Taksit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": 28,
+    "rateMax": null,
+    "graceDays": 70,
+    "limitMin": 400,
+    "limitMax": 10000,
+    "installmentMonthsMax": 24
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p82",
+   "bank": "rabita",
+   "src": "https://rabitabank.com/individual-customer/cards/kartmane-kredit-en",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Kartmane Kredit",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "grocery",
+     "rate": 1.5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "utilities",
+     "rate": 2,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "restaurant",
+     "rate": 2,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "clothing",
+     "rate": 5,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "electronics",
+     "rate": 3,
+     "min": null,
+     "note": null
+    },
+    {
+     "category": "cinema",
+     "rate": 10,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": {
+    "amount": 200,
+    "period": "month"
+   },
+   "miles": null,
+   "credit": {
+    "rateMin": 25,
+    "rateMax": null,
+    "graceDays": 70,
+    "limitMin": 200,
+    "limitMax": 15000,
+    "installmentMonthsMax": 36
+   },
+   "benefits": [],
+   "requirements": [
+    {
+     "az": "20–65 yaş",
+     "en": "Aged 20–65"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": {
+    "az": "3 000 ₼-dən yuxarı zamin tələb oluna bilər",
+    "en": "A guarantor may be needed above 3,000 ₼"
+   }
+  },
+  {
+   "id": "p83",
+   "bank": "bob",
+   "src": "https://www.bankofbaku.com/en/cards/credit-cards",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Bolkart Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "pick",
+     "rate": 3,
+     "min": null,
+     "note": null,
+     "of": [
+      "fuel",
+      "grocery",
+      "restaurant",
+      "clothing"
+     ]
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 60,
+    "limitMin": 300,
+    "limitMax": 10000,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p84",
+   "bank": "bob",
+   "src": "https://www.bankofbaku.com/en/cards/credit-cards",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Bolkart Gold Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 60,
+    "limitMin": 300,
+    "limitMax": 15000,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [
+    {
+     "az": "Ən azı 700 ₼ maaş",
+     "en": "Salary of at least 700 ₼"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p85",
+   "bank": "bob",
+   "src": "https://www.bankofbaku.com/en/cards/credit-cards",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Bolkart Diamond Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": null,
+    "rateMax": null,
+    "graceDays": 60,
+    "limitMin": 300,
+    "limitMax": 30000,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p86",
+   "bank": "access",
+   "src": "https://www.accessbank.az/en/private/creditcard/ok-kart/",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "OK kart",
+   "networks": [],
+   "fee": {
+    "amount": 0,
+    "currency": "AZN",
+    "period": null,
+    "note": null
+   },
+   "cashback": [
+    {
+     "category": "pick",
+     "rate": 3,
+     "min": null,
+     "note": null,
+     "of": [
+      "grocery",
+      "restaurant",
+      "clothing",
+      "cinema"
+     ]
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": 0,
+    "rateMax": null,
+    "graceDays": 30,
+    "limitMin": null,
+    "limitMax": null,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [
+    {
+     "az": "Ən azı 400 ₼ maaş",
+     "en": "Salary of at least 400 ₼"
+    }
+   ],
+   "note": {
+    "az": "Faiz yoxdur, amma qalan borcun hər 200 ₼-i üçün ayda 5 ₼ komissiya var",
+    "en": "No interest, but 5 ₼ a month for each 200 ₼ you carry over"
+   }
+  },
+  {
+   "id": "p87",
+   "bank": "ziraat",
+   "src": "https://ziraatbank.az/en/bankkart-credit-card",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Bankkart Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": 20,
+    "rateMax": null,
+    "graceDays": 40,
+    "limitMin": null,
+    "limitMax": null,
+    "installmentMonthsMax": 12
+   },
+   "benefits": [],
+   "requirements": [
+    {
+     "az": "Ən azı 22 yaş",
+     "en": "Aged 22 or over"
+    }
+   ],
+   "note": {
+    "az": "Platinum kartda 18%-dən",
+    "en": "From 18% on Platinum"
+   }
+  },
+  {
+   "id": "p88",
+   "bank": "afb",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Mono Kredit Kartı",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 10,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": {
+    "rateMin": 18,
+    "rateMax": null,
+    "graceDays": null,
+    "limitMin": null,
+    "limitMax": null,
+    "installmentMonthsMax": null
+   },
+   "benefits": [],
+   "requirements": [],
+   "note": {
+    "az": "Əlavə 1,5% komissiya göstərilib",
+    "en": "A 1.5% commission is also listed"
+   }
+  },
+  {
+   "id": "p89",
+   "bank": "express",
+   "src": "https://www.jafarnajafov.com/bank-kartlari-kesbek-muqayisesi",
+   "checked": "2026-10-07",
+   "type": "credit",
+   "name": "Expresso Standart Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [
+    {
+     "category": "partner",
+     "rate": 30,
+     "min": null,
+     "note": null
+    }
+   ],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p90",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Birbank Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p91",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Birbank Platinum Miles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p92",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Birbank Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p93",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Birbank Visa Infinite Miles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p94",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard World Elite Miles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p95",
+   "bank": "abb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/abb",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Tam Visa",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p96",
+   "bank": "abb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/abb",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "ABB-Qarabağ FK Standard",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p97",
+   "bank": "abb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/abb",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Alpha Card",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p98",
+   "bank": "yelo",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yelo-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Yelo Premium",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p99",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Kartmane Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p100",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Kartmane Gamer",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p101",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Expresso Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p102",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p103",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard Black Edition",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p104",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard Premium Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p105",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Pulkart Mastercard",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p106",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Pulkart VISA",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p107",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa AllMiles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p108",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Platinum AllMiles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p109",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Signature AllMiles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p110",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite AllMiles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p111",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Debit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p112",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Standart",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p113",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Gold",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p114",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p115",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Debit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p116",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Classic",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p117",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Gold",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p118",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p119",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bolkart Gold",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p120",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bolkart Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p121",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bolkart Diamond",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p122",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bolkart World Elite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p123",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Maaş kartı",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p124",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Neo Standard",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p125",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Neo Premium",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p126",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Wolt Kart",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p127",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Rəqəmsal Kart",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p128",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Debit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p129",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "VISA ILK Black",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p130",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "VISA ILK Blue",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p131",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "VISA Gold",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p132",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "VISA Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p133",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p134",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Standard",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p135",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p136",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard World Elite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p137",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "MasterCard Black Edition",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p138",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Vektor Kart",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p139",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Unimiles",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p140",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "UCard Gift",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p141",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Digital card",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p142",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p143",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p144",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard World Elite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p145",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard Black Edition",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p146",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p147",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard Debit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p148",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p149",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p150",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Mastercard Black Edition",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p151",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "BCR Visa Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p152",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "BCR Visa Infinite",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p153",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bankkart Debet",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p154",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bankkart Visa (TL)",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p155",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bankkart Visa Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p156",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bankkart Mastercard Debit Standart",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p157",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "debit",
+   "name": "Bankkart Mastercard Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p158",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Expresso Platinum Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p159",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Visa Infinite Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p160",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Mastercard Black Edition Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p161",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Worldcard Classic",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p162",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Worldcard Gold",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p163",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Worldcard Platinum",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p164",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Premium World Elite Mastercard",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p165",
+   "bank": "atb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/azer-turk-bank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "atb kredit kartı",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p166",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "type": "credit",
+   "name": "Bankkart Prestij Kredit",
+   "networks": [],
+   "fee": null,
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": null,
+   "credit": null,
+   "benefits": [],
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "abb-azal-miles",
+   "bank": "abb",
+   "type": "debit",
+   "name": "ABB-AZAL Miles Visa Platinum",
+   "networks": [
+    "Visa"
+   ],
+   "fee": {
+    "amount": 150,
+    "currency": "AZN",
+    "period": null,
+    "note": {
+     "az": "Kart 5 il etibarlıdır",
+     "en": "The card is valid for 5 years"
+    }
+   },
+   "cashback": [],
+   "cashbackCap": null,
+   "miles": {
+    "program": "AZAL Miles",
+    "rates": [
+     {
+      "where": "any",
+      "miles": 1,
+      "perAmount": 2,
+      "currency": "AZN"
+     }
+    ],
+    "welcome": 2000,
+    "note": {
+     "az": "Millər 36 ay etibarlıdır",
+     "en": "Miles are valid for 36 months"
+    }
+   },
+   "credit": null,
+   "benefits": [
+    {
+     "az": "2 000 «Xoşgəldin» mili",
+     "en": "2,000 welcome miles"
+    },
+    {
+     "az": "Ad günündə ikiqat mil",
+     "en": "Double miles on your birthday"
+    },
+    {
+     "az": "Hava limanına ildə 10 pulsuz transfer (Bakı, İstanbul, Dubay və s.)",
+     "en": "10 free airport transfers a year (Baku, Istanbul, Dubai and others)"
+    },
+    {
+     "az": "Hava limanlarında ildə 10 dəfə Fast Track",
+     "en": "Fast Track at airports, 10 times a year"
+    },
+    {
+     "az": "Lounge zallarına ildə 10 pulsuz giriş",
+     "en": "10 free lounge visits a year"
+    },
+    {
+     "az": "İldə 2 dəfə 2 GB pulsuz rouminq",
+     "en": "2 GB of free roaming, twice a year"
+    },
+    {
+     "az": "Costa Coffee-də 2 pulsuz kofe və hər alışda 10% endirim",
+     "en": "2 free coffees at Costa Coffee and 10% off every purchase"
+    },
+    {
+     "az": "Sağlam Ailə və Ultralab-da ildə 2 pulsuz test",
+     "en": "2 free tests a year at Sağlam Ailə and Ultralab"
+    },
+    {
+     "az": "Mil ilə alınan biletə 23 kq baqaj daxildir",
+     "en": "23 kg of baggage included on tickets bought with miles"
+    },
+    {
+     "az": "Uçuş və baqaj gecikməsinə görə kompensasiya",
+     "en": "Compensation for flight and baggage delays"
+    },
+    {
+     "az": "SIXT-də 15%-dək, AVIS-də 35%-dək avtomobil icarəsi endirimi",
+     "en": "Up to 15% off car hire at SIXT and up to 35% at AVIS"
+    },
+    {
+     "az": "Agoda-da otellərə 12% endirim",
+     "en": "12% off hotels on Agoda"
+    }
+   ],
+   "requirements": [],
+   "note": null,
+   "src": "https://abb-bank.az/ferdi/kartlar/debet-kartlari/azal-miles-visa-platinum-mc-black-edition",
+   "checked": "2026-12-25"
+  }
+ ],
+ "campaigns": [
+  {
+   "id": "abb-miles-1plus1",
+   "bank": "abb",
+   "title": {
+    "az": "Lounge və Fast Track-ə «1+1» giriş",
+    "en": "“1+1” lounge and Fast Track entry"
+   },
+   "summary": {
+    "az": "Beynəlxalq Fast Track və Lounge zallarına istədiyiniz insanla birlikdə daxil olun.",
+    "en": "Take someone with you to international Fast Track and airport lounges."
+   },
+   "benefits": [],
+   "conditions": [],
+   "cards": [
+    "abb-azal-miles"
+   ],
+   "partner": null,
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "status": "active",
+   "src": "https://abbmiles.az/campaigns",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb-miles-costa",
+   "bank": "abb",
+   "title": {
+    "az": "Costa Coffee-də pulsuz kofe və endirim",
+    "en": "Free coffee and discounts at Costa Coffee"
+   },
+   "summary": {
+    "az": "ABB-AZAL Miles sahiblərinə 2 pulsuz kofe və hər alışda 10% endirim.",
+    "en": "ABB-AZAL Miles holders get 2 free coffees and 10% off every purchase."
+   },
+   "benefits": [],
+   "conditions": [],
+   "cards": [
+    "abb-azal-miles"
+   ],
+   "partner": "Costa Coffee",
+   "start": null,
+   "end": "2026-12-31",
+   "status": "active",
+   "src": "https://abbmiles.az/campaigns",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb-miles-health",
+   "bank": "abb",
+   "title": {
+    "az": "Pulsuz check-up və endirimli müayinə",
+    "en": "Free check-up and discounted health services"
+   },
+   "summary": {
+    "az": "Visa kart sahibləri üçün Sağlam Ailə, Ultra Lab və Müasir Diaqnostika şəbəkəsində.",
+    "en": "For Visa cardholders at Sağlam Ailə, Ultra Lab and Müasir Diaqnostika."
+   },
+   "benefits": [],
+   "conditions": [],
+   "cards": [
+    "abb-azal-miles"
+   ],
+   "partner": "Sağlam Ailə",
+   "start": null,
+   "end": "2026-12-31",
+   "status": "active",
+   "src": "https://abbmiles.az/campaigns",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb-miles-dutyfree",
+   "bank": "abb",
+   "title": {
+    "az": "Duty-free mağazalarında keşbek",
+    "en": "Cashback at duty-free shops"
+   },
+   "summary": {
+    "az": "ABB-AZAL Miles Mastercard ilə dünyanın hava limanlarında.",
+    "en": "At airports worldwide with an ABB-AZAL Miles Mastercard."
+   },
+   "benefits": [],
+   "conditions": [],
+   "cards": [],
+   "partner": null,
+   "start": null,
+   "end": "2026-12-31",
+   "status": "active",
+   "src": "https://abbmiles.az/campaigns",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb-miles-restaurants",
+   "bank": "abb",
+   "title": {
+    "az": "Restoranlarda keşbek",
+    "en": "Cashback at restaurants"
+   },
+   "summary": {
+    "az": "ABB-AZAL Miles Mastercard ilə Azərbaycandakı restoranlarda.",
+    "en": "At restaurants in Azerbaijan with an ABB-AZAL Miles Mastercard."
+   },
+   "benefits": [],
+   "conditions": [],
+   "cards": [],
+   "partner": null,
+   "start": null,
+   "end": "2026-12-31",
+   "status": "active",
+   "src": "https://abbmiles.az/campaigns",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "abb-miles-newyear-2x",
+   "bank": "abb",
+   "title": {
+    "az": "Yeni ildə 2 qat mil",
+    "en": "Double miles for New Year"
+   },
+   "summary": {
+    "az": "Mil qazandıran hər POS və onlayn ödəniş 2 qat mil gətirir.",
+    "en": "Every POS and online payment that earns miles earns double."
+   },
+   "benefits": [
+    {
+     "az": "Qeydiyyat lazım deyil",
+     "en": "No registration needed"
+    }
+   ],
+   "conditions": [
+    {
+     "az": "Nağdlaşdırma, köçürmə və kredit ödənişləri daxil deyil",
+     "en": "Cash withdrawals, transfers and loan payments don’t count"
+    },
+    {
+     "az": "ABB mobile və digər ödəniş tətbiqləri ilə ödənişlər daxil deyil",
+     "en": "Payments through ABB mobile and other payment apps don’t count"
+    }
+   ],
+   "cards": [
+    "abb-azal-miles"
+   ],
+   "partner": null,
+   "start": "2025-12-29",
+   "end": "2026-01-02",
+   "status": "ended",
+   "src": "https://abbmiles.az/en/campaigns/abb-azal-miles-ile-2-qat-mil-kampaniyasi",
+   "checked": "2026-12-25"
+  }
+ ],
+ "deposits": [
+  {
+   "id": "p33AZN",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Digital depozit",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 100,
+   "rates": [],
+   "rateMax": 11.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p33USD",
+   "bank": "bob",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-of-baku",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Digital depozit",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.75,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p34AZN",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Rəqəmsal əmanət",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 200,
+   "rates": [],
+   "rateMax": 11.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p35AZN",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Depozit",
+    "en": "Deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p35USD",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Depozit",
+    "en": "Deposit"
+   },
+   "online": true,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p36AZN",
+   "bank": "abb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/abb",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Depozit",
+    "en": "Deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 300,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p36USD",
+   "bank": "abb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/abb",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Depozit",
+    "en": "Deposit"
+   },
+   "online": true,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p37AZN",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Universal əmanət",
+    "en": "Universal deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 200,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p37USD",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Universal əmanət",
+    "en": "Universal deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p38AZN",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Standart qazanc əmanəti",
+    "en": "Standard earnings deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 1000,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p38USD",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Standart qazanc əmanəti",
+    "en": "Standard earnings deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3,
+   "monthsMin": 1,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p39AZN",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Əmanət",
+    "en": "Deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 500,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p39USD",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Əmanət",
+    "en": "Deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.5,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p40AZN",
+   "bank": "afb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/afb-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 100,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p40USD",
+   "bank": "afb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/afb-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p41AZN",
+   "bank": "atb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/azer-turk-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 12,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p41USD",
+   "bank": "atb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/azer-turk-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 0.1,
+   "monthsMin": 12,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p42AZN",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 1000,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 12,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p42USD",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 12,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p43AZN",
+   "bank": "vtb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/vtb-azerbaijan",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Sərfəli əmanət",
+    "en": "Sərfəli deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 500,
+   "rates": [],
+   "rateMax": 10.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p43USD",
+   "bank": "vtb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/vtb-azerbaijan",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Sərfəli əmanət",
+    "en": "Sərfəli deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 1,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p44AZN",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 500,
+   "rates": [],
+   "rateMax": 10.25,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p44USD",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Klassik əmanət",
+    "en": "Classic deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p45AZN",
+   "bank": "access",
+   "src": "https://kredit-kalkulyatoru.com/banklar/accessbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 50,
+   "rates": [],
+   "rateMax": 10,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p45USD",
+   "bank": "access",
+   "src": "https://kredit-kalkulyatoru.com/banklar/accessbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.5,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p46AZN",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 500,
+   "rates": [],
+   "rateMax": 10,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p46USD",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 4.5,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p47AZN",
+   "bank": "yelo",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yelo-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Yelo Sabit",
+    "en": "Yelo Sabit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 100,
+   "rates": [],
+   "rateMax": 10,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p47USD",
+   "bank": "yelo",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yelo-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Yelo Sabit",
+    "en": "Yelo Sabit"
+   },
+   "online": true,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p48AZN",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 100,
+   "rates": [],
+   "rateMax": 10,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p48USD",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli depozit",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p49AZN",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Rəqəmsal əmanət",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 100,
+   "rates": [],
+   "rateMax": 10,
+   "monthsMin": 3,
+   "monthsMax": 24,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p50AZN",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 9.75,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p50USD",
+   "bank": "respublika",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-respublika",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 3.5,
+   "monthsMin": 6,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p51AZN",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": 1000,
+   "rates": [],
+   "rateMax": 9.75,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p51USD",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Müddətli əmanət",
+    "en": "Term deposit"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p52AZN",
+   "bank": "turan",
+   "src": "https://kredit-kalkulyatoru.com/banklar/turanbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Sirlər Xəzinəsi",
+    "en": "Sirlər Xəzinəsi"
+   },
+   "online": false,
+   "currency": "AZN",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 9.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p52USD",
+   "bank": "turan",
+   "src": "https://kredit-kalkulyatoru.com/banklar/turanbank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Sirlər Xəzinəsi",
+    "en": "Sirlər Xəzinəsi"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p53AZN",
+   "bank": "pasha",
+   "src": "https://kredit-kalkulyatoru.com/banklar/pasha-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Rəqəmsal depozit",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "AZN",
+   "minAmount": 500,
+   "rates": [],
+   "rateMax": 8.5,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p53USD",
+   "bank": "pasha",
+   "src": "https://kredit-kalkulyatoru.com/banklar/pasha-bank",
+   "checked": "2026-12-20",
+   "name": {
+    "az": "Rəqəmsal depozit",
+    "en": "Digital deposit"
+   },
+   "online": true,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 4,
+   "monthsMin": 3,
+   "monthsMax": 36,
+   "payout": null,
+   "note": null
+  },
+  {
+   "id": "p54USD",
+   "bank": "asb",
+   "src": "https://fed.az/az/bank/en-serfeli-dollar-emaneti-hansi-bankdadir-banklar-sertler-siyahi-dekabr-2026-270207",
+   "checked": "2026-12-03",
+   "name": {
+    "az": "Depozit (USD)",
+    "en": "Deposit (USD)"
+   },
+   "online": false,
+   "currency": "USD",
+   "minAmount": null,
+   "rates": [],
+   "rateMax": 2,
+   "monthsMin": 12,
+   "monthsMax": 12,
+   "payout": null,
+   "note": null
+  }
+ ],
+ "loans": [
+  {
+   "id": "p0",
+   "bank": "yelo",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yelo-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 8.9,
+   "rateMax": null,
+   "aprMin": 10.8,
+   "aprMax": 59.4,
+   "amountMin": 400,
+   "amountMax": 80000,
+   "monthsMin": 6,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "Ən azı 21 yaş",
+     "en": "Aged 21 or over"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    },
+    {
+     "az": "Rəsmi gəlir",
+     "en": "Official income"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p1",
+   "bank": "express",
+   "src": "https://kredit-kalkulyatoru.com/banklar/expressbank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 8.5,
+   "rateMax": 28.9,
+   "aprMin": 9.9,
+   "aprMax": 36.4,
+   "amountMin": 300,
+   "amountMax": 40000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "20–70 yaş",
+     "en": "Aged 20–70"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p2",
+   "bank": "unibank",
+   "src": "https://kredit-kalkulyatoru.com/banklar/unibank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9,
+   "rateMax": null,
+   "aprMin": 9,
+   "aprMax": 31.45,
+   "amountMin": 300,
+   "amountMax": 70000,
+   "monthsMin": 3,
+   "monthsMax": 60,
+   "requirements": [
+    {
+     "az": "18–70 yaş",
+     "en": "Aged 18–70"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    },
+    {
+     "az": "Rəsmi gəlir",
+     "en": "Official income"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p3",
+   "bank": "access",
+   "src": "https://kredit-kalkulyatoru.com/banklar/accessbank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.5,
+   "rateMax": 24,
+   "aprMin": 15,
+   "aprMax": null,
+   "amountMin": 500,
+   "amountMax": 50000,
+   "monthsMin": 6,
+   "monthsMax": 48,
+   "requirements": [
+    {
+     "az": "21–65 yaş",
+     "en": "Aged 21–65"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    },
+    {
+     "az": "İş yerindən arayış",
+     "en": "Employer's certificate"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p4",
+   "bank": "rabita",
+   "src": "https://kredit-kalkulyatoru.com/banklar/rabitabank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.5,
+   "rateMax": null,
+   "aprMin": 9.5,
+   "aprMax": 27.61,
+   "amountMin": null,
+   "amountMax": 70000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "20–65 yaş",
+     "en": "Aged 20–65"
+    },
+    {
+     "az": "Rəsmi gəlir",
+     "en": "Official income"
+    },
+    {
+     "az": "Azərbaycan vətəndaşlığı",
+     "en": "Azerbaijani citizenship"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p5",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.8,
+   "rateMax": null,
+   "aprMin": 11.5,
+   "aprMax": 18.5,
+   "amountMin": 500,
+   "amountMax": 80000,
+   "monthsMin": 6,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p6",
+   "bank": "vtb",
+   "src": "https://www.jafarnajafov.com/azerbaycanda-en-serfeli-nagd-kreditler",
+   "checked": "2026-11-25",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.9,
+   "rateMax": null,
+   "aprMin": 9.9,
+   "aprMax": 28,
+   "amountMin": 300,
+   "amountMax": 100000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": {
+    "az": "Komissiyasız",
+    "en": "No commission"
+   }
+  },
+  {
+   "id": "p7",
+   "bank": "atb",
+   "src": "https://www.jafarnajafov.com/azerbaycanda-en-serfeli-nagd-kreditler",
+   "checked": "2026-11-25",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.9,
+   "rateMax": null,
+   "aprMin": 9.9,
+   "aprMax": 31.9,
+   "amountMin": 300,
+   "amountMax": 80000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "18–70 yaş",
+     "en": "Aged 18–70"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p8",
+   "bank": "bob",
+   "src": "https://www.jafarnajafov.com/azerbaycanda-en-serfeli-nagd-kreditler",
+   "checked": "2026-11-25",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 9.9,
+   "rateMax": 37.9,
+   "aprMin": 10.9,
+   "aprMax": 39.46,
+   "amountMin": null,
+   "amountMax": 80000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    },
+    {
+     "az": "İş yerindən arayış",
+     "en": "Employer's certificate"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p9",
+   "bank": "turan",
+   "src": "https://kredit-kalkulyatoru.com/banklar/turanbank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "İstehlak krediti",
+    "en": "Consumer loan"
+   },
+   "rateMin": 9.9,
+   "rateMax": null,
+   "aprMin": 13.4,
+   "aprMax": 31.5,
+   "amountMin": 500,
+   "amountMax": 50000,
+   "monthsMin": 6,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "20–68 yaş",
+     "en": "Aged 20–68"
+    },
+    {
+     "az": "Son işdə 3 ay staj",
+     "en": "3 months in your current job"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p10",
+   "bank": "respublika",
+   "src": "https://www.jafarnajafov.com/azerbaycanda-en-serfeli-nagd-kreditler",
+   "checked": "2026-11-25",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 10,
+   "rateMax": null,
+   "aprMin": 14.8,
+   "aprMax": 26.3,
+   "amountMin": 200,
+   "amountMax": 50000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": {
+    "az": "Komissiya 1%-dən",
+    "en": "Commission from 1%"
+   }
+  },
+  {
+   "id": "p11",
+   "bank": "afb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/afb-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 10.5,
+   "rateMax": null,
+   "aprMin": 10.5,
+   "aprMax": 34.6,
+   "amountMin": 500,
+   "amountMax": 80000,
+   "monthsMin": 3,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p12",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 10.9,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": 43.84,
+   "amountMin": null,
+   "amountMax": 80000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "Son işdə 3 ay staj",
+     "en": "3 months in your current job"
+    },
+    {
+     "az": "Rəsmi gəlir",
+     "en": "Official income"
+    }
+   ],
+   "note": {
+    "az": "Adətən zaminsiz",
+    "en": "Usually no guarantor"
+   }
+  },
+  {
+   "id": "p13",
+   "bank": "abb",
+   "src": "https://www.jafarnajafov.com/azerbaycanda-en-serfeli-nagd-kreditler",
+   "checked": "2026-11-25",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 10.9,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 70000,
+   "monthsMin": null,
+   "monthsMax": 60,
+   "requirements": [
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": {
+    "az": "Zaminsiz",
+    "en": "No guarantor"
+   }
+  },
+  {
+   "id": "p14",
+   "bank": "pasha",
+   "src": "https://kredit-kalkulyatoru.com/banklar/pasha-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 10.9,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": 500,
+   "amountMax": 100000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": {
+    "az": "Ən aşağı faiz maaş kartı sahiblərinə",
+    "en": "Lowest rate is for salary-card holders"
+   }
+  },
+  {
+   "id": "p15",
+   "bank": "ziraat",
+   "src": "https://kredit-kalkulyatoru.com/banklar/ziraat-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "İstehlak krediti",
+    "en": "Consumer loan"
+   },
+   "rateMin": 10.9,
+   "rateMax": null,
+   "aprMin": 14.41,
+   "aprMax": 22.73,
+   "amountMin": 300,
+   "amountMax": 50000,
+   "monthsMin": 3,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": {
+    "az": "Komissiya 1%-dən",
+    "en": "Commission from 1%"
+   }
+  },
+  {
+   "id": "p16",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Əmək haqqı krediti",
+    "en": "Payroll loan"
+   },
+   "rateMin": 11.5,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": 300,
+   "amountMax": 50000,
+   "monthsMin": 3,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "Maaşı bu bankdan almaq",
+     "en": "Salary paid into this bank"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "p17",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "İstehlak krediti",
+    "en": "Consumer loan"
+   },
+   "rateMin": 12,
+   "rateMax": 20,
+   "aprMin": 15.21,
+   "aprMax": 39.35,
+   "amountMin": null,
+   "amountMax": 250000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [
+    {
+     "az": "20–70 yaş",
+     "en": "Aged 20–70"
+    },
+    {
+     "az": "Son işdə 6 ay staj",
+     "en": "6 months in your current job"
+    }
+   ],
+   "note": {
+    "az": "12% kampaniyası 30.12.2026-dək",
+    "en": "12% campaign ends 30 Dec 2026"
+   }
+  },
+  {
+   "id": "p18",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "kind": "cash",
+   "name": {
+    "az": "Nağd kredit",
+    "en": "Cash loan"
+   },
+   "rateMin": 13,
+   "rateMax": 17,
+   "aprMin": 14.05,
+   "aprMax": 18.43,
+   "amountMin": 1000,
+   "amountMax": 100000,
+   "monthsMin": 12,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p19",
+   "bank": "asb",
+   "src": "https://mani.az/kredit/nagd",
+   "checked": null,
+   "kind": "cash",
+   "name": {
+    "az": "İstehlak krediti",
+    "en": "Consumer loan"
+   },
+   "rateMin": 13,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": null,
+   "monthsMin": null,
+   "monthsMax": 36,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p20",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Avtokredit",
+    "en": "Car loan"
+   },
+   "rateMin": 12,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": 5000,
+   "amountMax": 200000,
+   "monthsMin": 12,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p21",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Avtokredit",
+    "en": "Car loan"
+   },
+   "rateMin": 12,
+   "rateMax": 16,
+   "aprMin": 12.23,
+   "aprMax": 17.09,
+   "amountMin": 15000,
+   "amountMax": 100000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p22",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Avtokredit",
+    "en": "Car loan"
+   },
+   "rateMin": 13,
+   "rateMax": null,
+   "aprMin": 16.8,
+   "aprMax": 26.2,
+   "amountMin": 3000,
+   "amountMax": null,
+   "monthsMin": 3,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p23",
+   "bank": "turan",
+   "src": "https://kredit-kalkulyatoru.com/banklar/turanbank",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Eko Avto",
+    "en": "Eco car loan"
+   },
+   "rateMin": 13,
+   "rateMax": 16,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": 5000,
+   "amountMax": 100000,
+   "monthsMin": 3,
+   "monthsMax": 48,
+   "requirements": [],
+   "note": {
+    "az": "Yalnız elektrik və hibrid",
+    "en": "Electric and hybrid only"
+   }
+  },
+  {
+   "id": "p24",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Avtokredit",
+    "en": "Car loan"
+   },
+   "rateMin": 14,
+   "rateMax": 20,
+   "aprMin": 14.46,
+   "aprMax": 32.32,
+   "amountMin": null,
+   "amountMax": 250000,
+   "monthsMin": null,
+   "monthsMax": 59,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p25",
+   "bank": "afb",
+   "src": "https://kredit-kalkulyatoru.com/banklar/afb-bank",
+   "checked": "2026-12-20",
+   "kind": "car",
+   "name": {
+    "az": "Avtokredit",
+    "en": "Car loan"
+   },
+   "rateMin": 14,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": 10000,
+   "amountMax": 100000,
+   "monthsMin": 3,
+   "monthsMax": 60,
+   "requirements": [],
+   "note": {
+    "az": "Elektrik və hibrid 14%, digərləri 16%",
+    "en": "Electric and hybrid 14%, others 16%"
+   }
+  },
+  {
+   "id": "p26",
+   "bank": "kapital",
+   "src": "https://kredit-kalkulyatoru.com/banklar/kapital-bank",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 3.7,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 500000,
+   "monthsMin": null,
+   "monthsMax": null,
+   "requirements": [],
+   "note": {
+    "az": "Güzəştli dövlət 3,7%, adi dövlət 7%, bank ipotekası 16,5%-dən",
+    "en": "Preferential state 3.7%, standard state 7%, bank mortgage from 16.5%"
+   }
+  },
+  {
+   "id": "p27",
+   "bank": "pasha",
+   "src": "https://kredit-kalkulyatoru.com/banklar/pasha-bank",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 4,
+   "rateMax": 8,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 150000,
+   "monthsMin": null,
+   "monthsMax": 360,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p28",
+   "bank": "turan",
+   "src": "https://kredit-kalkulyatoru.com/banklar/turanbank",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 4,
+   "rateMax": 8,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 150000,
+   "monthsMin": 36,
+   "monthsMax": 360,
+   "requirements": [],
+   "note": {
+    "az": "4% güzəştli: 100 000 ₼-dək",
+    "en": "4% subsidised: up to 100,000 ₼"
+   }
+  },
+  {
+   "id": "p29",
+   "bank": "yapi",
+   "src": "https://kredit-kalkulyatoru.com/banklar/yapi-kredi",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 4,
+   "rateMax": 8,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 150000,
+   "monthsMin": 36,
+   "monthsMax": 360,
+   "requirements": [],
+   "note": {
+    "az": "4% güzəştli: 100 000 ₼-dək",
+    "en": "4% subsidised: up to 100,000 ₼"
+   }
+  },
+  {
+   "id": "p30",
+   "bank": "avrasiya",
+   "src": "https://kredit-kalkulyatoru.com/banklar/bank-avrasiya",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 8,
+   "rateMax": null,
+   "aprMin": 8.1,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 150000,
+   "monthsMin": null,
+   "monthsMax": 300,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p31",
+   "bank": "premium",
+   "src": "https://kredit-kalkulyatoru.com/banklar/premium-bank",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 8,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 150000,
+   "monthsMin": null,
+   "monthsMax": 300,
+   "requirements": [],
+   "note": null
+  },
+  {
+   "id": "p32",
+   "bank": "xalq",
+   "src": "https://kredit-kalkulyatoru.com/banklar/xalq-bank",
+   "checked": "2026-12-20",
+   "kind": "home",
+   "name": {
+    "az": "İpoteka",
+    "en": "Mortgage"
+   },
+   "rateMin": 11,
+   "rateMax": null,
+   "aprMin": null,
+   "aprMax": null,
+   "amountMin": null,
+   "amountMax": 250000,
+   "monthsMin": null,
+   "monthsMax": 264,
+   "requirements": [],
+   "note": {
+    "az": "11% kampaniyası 30.12.2026-dək",
+    "en": "11% campaign ends 30 Dec 2026"
+   }
+  }
+ ]
+}
