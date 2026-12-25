@@ -1,36 +1,17 @@
 /* Forms, dialog and shared product details. Colours come from each design's tokens. */
 .i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.25em}
 .mono{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;background:var(--b);color:var(--on-mono);font-weight:700;font-size:15px;border-radius:var(--r-s)}
-button,input{font:inherit;color:inherit}button{cursor:pointer}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.link{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;min-height:28px}
-.go{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--r-s);min-height:52px;padding:12px 24px;font-weight:700;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .16s}
-.go:active{transform:scale(.98)}.go:disabled{opacity:.6}
-@media(hover:hover){.go:hover{background:var(--accent-2)}}
 .flow-in,.flow .body{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
-.flow-in label,.flow label{display:grid;gap:6px;font-weight:600}
-.flow-in input:not([type=checkbox],[type=range]),.flow input:not([type=checkbox],[type=range]){width:100%;min-height:52px;padding:10px 14px;font-size:18px;font-weight:400;background:var(--field);border:1.5px solid var(--line);border-radius:var(--r-s)}
-[name=fin]{text-transform:uppercase}input::placeholder{color:var(--muted);opacity:1}
-input[aria-invalid=true]{border-color:var(--bad)!important}
+[name=fin]{text-transform:uppercase}[name=fin]::placeholder{text-transform:none}
 .tel{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px}.tel>span{font-weight:400;font-size:18px}
-.err{margin:-4px 0 0;color:var(--bad);font-size:15px}
-.flow-in .check,.flow .check{grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;font-size:15px;line-height:1.45;padding-block:6px}
-.check input{width:24px;height:24px;margin:0;accent-color:var(--accent)}
+.err{margin:2px 0 0;color:var(--bad);font-size:15px}
 .demo{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
-.sum{display:grid;gap:4px}.sum label{display:flex;justify-content:space-between;gap:12px}.sum output{font-weight:700;font-variant-numeric:tabular-nums}
-[type=range]{width:100%;height:36px;margin:0;accent-color:var(--accent)}
+.sum{display:grid;gap:4px}.over{display:flex;justify-content:space-between;gap:12px}.pick__itemText small{display:block;font-weight:400;font-size:14px}
 .pay{margin:0;font-size:15px}.pay strong{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink)}
 .known{margin:0;font-weight:600}
-.flow{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:var(--r-l);background:var(--paper);color:var(--ink);overflow:auto;transition:opacity .2s,transform .24s cubic-bezier(.23,1,.32,1)}
-@starting-style{.flow[open]{opacity:0;transform:translateY(16px)}}
-.flow::backdrop{background:var(--scrim)}
 .flow form{padding:20px}.flow header{display:flex;gap:14px;align-items:center;margin-bottom:18px}.flow header div{flex:1}.flow h2{margin:0;font-size:20px;line-height:1.2}.flow header p{margin:2px 0 0;color:var(--muted)}
-.close{width:44px;height:44px;border:0;background:none;display:grid;place-items:center;flex:none}
 .done{display:grid;gap:10px;justify-items:start}.done>.i{width:52px;height:52px;color:var(--accent)}.done h3,.flow-in h3{margin:0;font-size:22px;line-height:1.2}.done p,.flow-in p{margin-block:0}.flow-in h3:focus{outline:0}
 .limit{font-size:clamp(40px,7vw,60px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
-.tabs{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
-.tabs button{display:flex;gap:10px;align-items:center;text-align:start;padding:10px;background:none;border:1.5px solid var(--line);border-radius:var(--r-s);font-weight:600;line-height:1.25}
-.tabs button[aria-pressed=true]{border-color:var(--accent);background:var(--tint)}.tabs small{display:block;font-weight:400;font-size:14px}
 .busy{display:grid;gap:16px;justify-items:center;padding:48px 0;font-weight:600;text-align:center}
 .weave{display:grid;grid-template-columns:repeat(4,16px);gap:4px}.weave i{height:16px;background:var(--accent);animation:knot 1.1s infinite}.weave i:nth-child(2n){background:var(--ink)}
 .weave i:nth-child(2),.weave i:nth-child(5){animation-delay:.12s}.weave i:nth-child(3),.weave i:nth-child(6){animation-delay:.24s}.weave i:nth-child(4),.weave i:nth-child(7){animation-delay:.36s}.weave i:nth-child(8){animation-delay:.48s}
@@ -38,4 +19,3 @@ input[aria-invalid=true]{border-color:var(--bad)!important}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 24px;margin:0}.facts dt{font-size:14px;color:var(--muted)}.facts dd{margin:2px 0 0;font-weight:600;font-variant-numeric:tabular-nums}
 .needs{margin:14px 0 0;max-width:68ch}.src{margin:8px 0 0;font-size:14px;color:var(--muted)}.src a{color:inherit}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.weave i{opacity:1}}
-.keep{white-space:nowrap}

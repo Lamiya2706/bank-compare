@@ -2,7 +2,7 @@
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { useLayoutEffect, useRef, type RefObject } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type RefObject } from 'react';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 export const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,10 +16,42 @@ export function useReorder(list: RefObject<HTMLElement | null>, order: string) {
       const id = el.dataset.row!, top = el.offsetTop, old = was.current.get(id); now.set(id, top);
       if (calm || !was.current.size || old === top) return;
       if (old == null) gsap.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .26, ease: 'power3.out', overwrite: true, clearProps: 'transform,opacity' });
-      else gsap.fromTo(el, { y: old - top + (Number(gsap.getProperty(el, 'y')) || 0) }, { y: 0, duration: .32, ease: 'power3.out', overwrite: true, clearProps: 'transform' });
+      else gsap.fromTo(el, { y: old - top + (Number(gsap.getProperty(el, 'y')) || 0) }, { y: 0, opacity: 1, duration: .32, ease: 'power3.out', overwrite: true, clearProps: 'transform,opacity' }) /* opacity: the row may still be arriving */;
     });
     was.current = now;
   }, [order]);
+}
+
+/* Which section is being read: the one crossing a line 40% down the screen. A chosen link stays active while the page travels past the others. */
+export function useSection(ids: string[]): [string, (id: string) => void] {
+  const [at, setAt] = useState(ids[0]!), held = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => {
+    let raf = 0;
+    const read = () => { raf = 0; if (held.current) return; const line = innerHeight * .4; let now = ids[0]!; for (const id of ids) { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= line) now = id; } setAt(now); };
+    const queue = () => { raf ||= requestAnimationFrame(read); }, settle = () => { clearTimeout(held.current); held.current = undefined; queue(); };
+    addEventListener('scroll', queue, { passive: true }); addEventListener('resize', queue); addEventListener('scrollend', settle); addEventListener('wheel', settle, { passive: true }); addEventListener('touchmove', settle, { passive: true }); read();
+    return () => { cancelAnimationFrame(raf); clearTimeout(held.current); removeEventListener('scroll', queue); removeEventListener('resize', queue); removeEventListener('scrollend', settle); removeEventListener('wheel', settle); removeEventListener('touchmove', settle); };
+  }, []);
+  return [at, id => { setAt(id); clearTimeout(held.current); held.current = setTimeout(() => { held.current = undefined; dispatchEvent(new Event('scroll')); }, 1500); }];
+}
+
+/* A list that starts short. Opening and closing change its height smoothly, and the button under it keeps its place on screen when closing. */
+export function useMore(box: RefObject<HTMLElement | null>, short: number) {
+  const [more, setMore] = useState(false), from = useRef<number | null>(null), run = useRef<gsap.core.Tween | null>(null);
+  const clear = () => { gsap.set(box.current, { clearProps: 'height,overflow' }); run.current = null; };
+  useLayoutEffect(() => {
+    const el = box.current, h = from.current; from.current = null; if (!el || h == null || !more) return;
+    run.current = gsap.fromTo(el, { height: h, overflow: 'hidden' }, { height: el.scrollHeight, duration: .34, ease: 'power3.out', onComplete: clear });
+  }, [more]);
+  function toggle() {
+    const el = box.current; run.current?.kill(); run.current = null;
+    const next = el?.nextElementSibling as HTMLElement | null | undefined, at = next?.getBoundingClientRect().top ?? 0, keep = () => { if (next) scrollBy({ top: next.getBoundingClientRect().top - at, behavior: 'instant' }); };
+    if (!el || calm) { setMore(!more); if (more) requestAnimationFrame(keep); return; }
+    if (!more) { from.current = el.offsetHeight; return setMore(true); }
+    const last = el.querySelectorAll<HTMLElement>('[data-row]')[short - 1]; if (!last) return setMore(false);
+    run.current = gsap.fromTo(el, { height: el.offsetHeight, overflow: 'hidden' }, { height: last.offsetTop + last.offsetHeight, duration: .3, ease: 'power3.out', onUpdate: keep, onComplete: () => { setMore(false); clear(); requestAnimationFrame(keep); } });
+  }
+  return { more, toggle, reset: () => { run.current?.kill(); clear(); setMore(false); } };
 }
 
 /* Section titles light up word by word as they are read into view; `.benefit` lines light up as they pass the reading line */

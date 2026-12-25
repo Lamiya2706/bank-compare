@@ -27,8 +27,13 @@ Every push to `main` runs the tests and puts the site on GitHub Pages (`.github/
 | `src/data` | Bank data, its types and bank colours |
 | `src/lib` | Understanding a request, ranking, cashback maths, campaign dates, languages, motion |
 | `src/scene` | 3D scenes (Three.js): the fan of cards and the featured card |
-| `src/components` | Page sections (React) |
+| `src/components` | Page sections (React). `controls.tsx` holds the Chakra UI controls the sections share |
+| `src/theme.ts` | Chakra UI in this site's look: colours come from the variables in `src/styles/site.css` |
 | `src/api` | The seam for bank APIs |
+
+## Card pictures
+
+`public/cards/` holds pictures of real cards, cut out and straightened from what each bank publishes, with small copies for lists in `public/cards/s/`. `src/data/card-art.json` keeps the address each one came from. A card that isn't listed there gets our own neutral design with the bank's name; it never imitates the real card. The pictures and logos belong to the banks.
 
 ## Updating the data
 

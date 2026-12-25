@@ -1,5 +1,6 @@
 /* Shared 3D kit: studio light, card / coin / note shapes, and card faces drawn on canvas.
-   Faces carry the bank's name and colour only. They are not copies of real cards. */
+   A card with a picture published by its bank shows that picture, unchanged. Every other card gets our own face,
+   which carries the bank's name and colour only and does not imitate the real card. */
 import * as T from 'three';
 export { T };
 
@@ -57,7 +58,7 @@ function engrave(c, W, H, kind, col) {
 const fit = (c, text, max, size, w) => { do c.font = `${w} ${size}px Onest`; while (c.measureText(text).width > max && (size -= 2) > 14); return size; };
 
 /* Portrait card: the corner index holds what matters, so a fanned card still reads */
-export type Face = { name: string; code: string; color: string; kind: number; logo: string | null; id?: string; best?: boolean; fig?: string; sub?: string };
+export type Face = { name: string; code: string; color: string; kind: number; logo: string | null; art?: { src: string; w: number; h: number } | null; id?: string; best?: boolean; fig?: string; sub?: string };
 export function portrait(tex: T.CanvasTexture | null, { name, code, color, kind, fig, sub }: Face, logo?: HTMLImageElement | null) {
   const cv: HTMLCanvasElement = (tex?.image as HTMLCanvasElement) || Object.assign(document.createElement('canvas'), { width: 512, height: 812 }), c = cv.getContext('2d')!, W = 512, H = 812;
   const g = c.createLinearGradient(0, 0, W * .6, H); g.addColorStop(0, shade(color, .06)); g.addColorStop(.3, shade(color, -.12)); g.addColorStop(.72, shade(color, -.68)); g.addColorStop(1, shade(color, -.86));
@@ -90,6 +91,26 @@ function tile(c, img: HTMLImageElement, x: number, y: number, s: number) {
   c.drawImage(img, x + (s - w) / 2, y + (s - h) / 2, w, h); c.restore();
 }
 const loaded = new Map<string, HTMLImageElement | null>();
+/* The bank's own picture as a texture, and the colour at its edge for the side of the card */
+const arts = new WeakMap<T.WebGLRenderer, Map<string, T.Texture>>();
+export function artMap(gl: T.WebGLRenderer, src: string) {
+  const img = logoOf(src); if (!img) return null;
+  const mine = arts.get(gl) ?? arts.set(gl, new Map()).get(gl)!; let x = mine.get(src);
+  if (!x) { x = new T.Texture(img); x.colorSpace = T.SRGBColorSpace; x.anisotropy = 8; x.needsUpdate = true; mine.set(src, x); }
+  return x;
+}
+export function rimOf(img: HTMLImageElement) {
+  const c = Object.assign(document.createElement('canvas'), { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true })!;
+  c.drawImage(img, img.naturalWidth * .3, img.naturalHeight * .97, img.naturalWidth * .4, img.naturalHeight * .02, 0, 0, 1, 1); const [r, g, b] = c.getImageData(0, 0, 1, 1).data;
+  return `rgb(${r},${g},${b})`;
+}
+/* The figure stands above a real card, so nothing is printed over the bank's design */
+export function tag(tex: T.CanvasTexture | null, fig: string, sub: string) {
+  const cv: HTMLCanvasElement = (tex?.image as HTMLCanvasElement) || Object.assign(document.createElement('canvas'), { width: 1024, height: 132 }), c = cv.getContext('2d')!;
+  c.clearRect(0, 0, 1024, 132); c.textBaseline = 'alphabetic'; c.fillStyle = '#fff'; c.font = '600 96px Onest'; c.letterSpacing = '-3px'; c.fillText(fig, 4, 96); const x = c.measureText(fig).width + 26;
+  c.letterSpacing = '0px'; c.fillStyle = '#d9d1ff'; fit(c, sub, 1016 - x, 44, 500); if (sub) c.fillText(sub, x, 94);
+  if (!tex) { tex = new T.CanvasTexture(cv); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8; } tex.needsUpdate = true; return tex;
+}
 export const loadLogos = (urls: (string | null)[]) => Promise.all([...new Set(urls)].filter((u): u is string => !!u && !loaded.has(u)).map(async u => { const i = new Image(); i.src = u; loaded.set(u, await i.decode().then(() => i.naturalWidth ? i : null, () => null)); }));
 export const logoOf = (u: string | null) => u ? loaded.get(u) ?? null : null;
 export const fontReady = () => Promise.race([Promise.all(['500', '600', '700'].map(w => document.fonts.load(`${w} 40px Onest`, 'Əəğş₼'))), new Promise(r => setTimeout(r, 2500))]).catch(() => {});

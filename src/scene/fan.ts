@@ -1,7 +1,7 @@
 /* Voice version: one card per bank, held as a fan. Speaking sends a wave through it, an answer re-deals it. */
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { T, stage, slab, portrait, shade, fontReady, calm, loadLogos, logoOf, type Face } from './kit';
+import { T, stage, slab, portrait, shade, fontReady, calm, loadLogos, logoOf, artMap, rimOf, tag, type Face } from './kit';
 export type { Face };
 gsap.registerPlugin(ScrollTrigger);
 
@@ -41,17 +41,17 @@ export async function openFan({ canvas, hero, above, onPick }: Options): Promise
   const rimL = new T.DirectionalLight('#7a4dff', 3.2), rimR = new T.DirectionalLight('#4a3bff', 2.6); rimL.position.set(-9, 3, -2); rimR.position.set(9, 4, -1); scene.add(rimL, rimR);
   const field = waves(); scene.add(field.m); let last = 0, speed = calm ? 0 : 1, awake = performance.now() + 9000;
   if (calm) { field.u.show.value = 1; field.u.t.value = 4; }
-  const deck = new T.Group(), geo = slab(CW, CH, .17, .055), cards: any[] = []; scene.add(deck);
-  const state = { spread: 0, wave: 0, scroll: 0, high: 0 }; let on = false, hot: any = null, timeline: gsap.core.Timeline | null = null, top0 = 0, turn = 0;
+  const deck = new T.Group(), geo = slab(CW, CH, .17, .055), flat = slab(CH, CW, .17, .055), label = new T.PlaneGeometry(3.3, 3.3 * 132 / 1024), cards: any[] = []; scene.add(deck);
+  const state = { spread: 0, wave: 0, scroll: 0, high: 0, low: 0 }; let on = false, hot: any = null, timeline: gsap.core.Timeline | null = null, top0 = 0, turn = 0;
 
   // Pose: slot (place in the fan, centre 0), up (raised by rank or pointer)
   function pose(now) {
     for (const c of cards) {
       const s = c.s, a = s.slot * s.step * state.spread, lift = s.up + s.hover * .45 + Math.sin(now * .006 + s.slot * .75) * state.wave * .42, r = R + lift;
-      c.position.set(Math.sin(a) * r, Math.cos(a) * r - R - (1 - state.spread) * 1.4 - s.drop * 6, s.z);
+      c.position.set(Math.sin(a) * r, Math.cos(a) * r - R + s.top - (1 - state.spread) * 1.4 - s.drop * 6, s.z);
       c.rotation.set(-.2 + state.wave * Math.cos(now * .006 + s.slot * .75) * .12, .26 - s.face * .26, -a);
     }
-    deck.position.y = top0 + state.high * .75 * deck.scale.x - state.scroll * 1.6; deck.rotation.z = state.scroll * -.1;
+    deck.position.y = top0 + (state.high * .75 - state.low * .24) * deck.scale.x - state.scroll * 1.6; deck.rotation.z = state.scroll * -.1;
   }
   const poke = () => { if (calm) return; awake = performance.now() + 7000; draw(); };
   onFrame(now => {
@@ -63,20 +63,22 @@ export async function openFan({ canvas, hero, above, onPick }: Options): Promise
   function make(n) {
     while (cards.length < n) {
       const m: any = new T.Mesh(geo, [new T.MeshPhysicalMaterial({ roughness: .42, clearcoat: .7, clearcoatRoughness: .16 }), new T.MeshStandardMaterial({ roughness: .5 })]);
-      m.castShadow = m.receiveShadow = true; m.s = { slot: 0, step: .07, up: 0, hover: 0, z: 0, drop: 0, face: 0 }; deck.add(m); cards.push(m);
+      m.castShadow = m.receiveShadow = true; m.s = { slot: 0, step: .07, up: 0, hover: 0, z: 0, drop: 0, face: 0, top: 0 }; m.own = null; m.tag = new T.Mesh(label, new T.MeshBasicMaterial({ transparent: true, depthWrite: false, toneMapped: false })); m.add(m.tag); deck.add(m); cards.push(m);
     }
   }
   function dress(list) {
-    state.high = list.some(d => d.best) ? 0 : 1;
+    const top = list.find(d => d.best), beside = top?.art && top.art.w > top.art.h ? .95 : .42; state.high = top ? 0 : 1; state.low = top?.art ? 1 : 0;
     make(list.length); const mid = (list.length - 1) / 2, wide = list.length > 11, narrow = canvas.clientWidth < 700;
     cards.forEach((c, i) => {
       c.visible = i < list.length; if (!c.visible) return;
-      const d = list[i], [face, edge] = c.material; face.map = portrait(face.map, d, logoOf(d.logo)); face.needsUpdate = true; edge.color.set(shade(d.color, .3)); c.d = d;
-      const slot = i - mid; Object.assign(c.s, { slot: slot + (d.best || wide ? 0 : Math.sign(slot) * .42), step: wide ? .068 : narrow ? .1 : .112, z: d.best ? .5 : i * .06 - list.length * .03, up: 0, hover: 0, face: d.best ? 1 : 0 });
+      const d = list[i], [face, edge] = c.material, art = d.art && artMap(gl, d.art.src), side = !!art && d.art.w > d.art.h, W = side ? CH : CW, H = side ? CW : CH;
+      face.map = art || (c.own = portrait(c.own, d, logoOf(d.logo))); face.clearcoat = art ? .06 : .7; face.specularIntensity = art ? .25 : 1; face.roughness = art ? .55 : .42; face.needsUpdate = true; edge.color.set(art ? rimOf(logoOf(d.art.src)!) : shade(d.color, .3)); c.d = d; c.geometry = side ? flat : geo;
+      c.tag.visible = !!art && !!d.fig; if (c.tag.visible) { c.tag.material.map = c.words = tag(c.words, d.fig, d.best ? d.sub ?? '' : ''); c.tag.material.needsUpdate = true; c.tag.position.set(-W / 2 + 1.72, H / 2 + .26, .04); }
+      const slot = i - mid; Object.assign(c.s, { slot: slot + (d.best || wide ? 0 : Math.sign(slot) * beside), step: wide ? .068 : narrow ? .1 : .112, z: d.best ? .5 : i * .06 - list.length * .03, up: 0, hover: 0, face: d.best ? 1 : 0, top: side ? (CH - CW) / 2 : 0 });
     });
   }
   async function deal(list: Face[], first = false) {
-    const mine = ++turn; await loadLogos(list.map(d => d.logo)); if (mine !== turn) return; // a newer hand is on its way
+    const mine = ++turn; await loadLogos(list.flatMap(d => [d.logo, d.art?.src ?? null])); if (mine !== turn) return; // a newer hand is on its way
     poke();
     timeline?.kill(); hot = null;
     if (calm) { dress(list); cards.forEach(c => c.s.up = c.d?.best ? .75 : 0); state.spread = 1; draw(); return; }

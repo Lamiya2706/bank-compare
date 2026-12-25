@@ -13,5 +13,11 @@ for (const kind of ['cards', 'campaigns', 'deposits', 'loans']) for (const x of 
   for (const [a, b] of [['rateMin', 'rateMax'], ['amountMin', 'amountMax'], ['monthsMin', 'monthsMax']]) if (x[a] != null && x[b] != null && x[a] > x[b]) bad.push(`${at}: ${a} is above ${b}`);
   for (const c of x.cashback ?? []) if (!(c.rate >= 0 && c.rate <= 100)) bad.push(`${at}: cashback rate ${c.rate}`);
 }
-console.log(bad.length ? bad.join('\n') : `OK: ${d.banks.length} banks, ${d.cards.length} cards, ${d.campaigns.length} campaigns, ${d.deposits.length} deposits, ${d.loans.length} loans`);
+const art = JSON.parse(readFileSync(new URL('../src/data/card-art.json', import.meta.url), 'utf8')), cards = new Set(d.cards.map(c => c.id));
+for (const [id, a] of Object.entries(art)) {
+  if (!cards.has(id)) bad.push(`card-art ${id}: no such card`);
+  if (!/^https:\/\//.test(a.from ?? '')) bad.push(`card-art ${id}: no address of the bank's picture`);
+  for (const f of [`cards/${id}.webp`, `cards/s/${id}.webp`]) if (!existsSync(new URL('../public/' + f, import.meta.url))) bad.push(`card-art ${id}: public/${f} is missing`);
+}
+console.log(bad.length ? bad.join('\n') : `OK: ${d.banks.length} banks, ${d.cards.length} cards (${Object.keys(art).length} with the bank's picture), ${d.campaigns.length} campaigns, ${d.deposits.length} deposits, ${d.loans.length} loans`);
 process.exit(bad.length ? 1 : 0);

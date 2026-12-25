@@ -1,5 +1,5 @@
-import { useEffect, useRef, type ReactNode } from 'react';
-import { bankOf, brandOf } from '../data';
+import type { ComponentProps } from 'react';
+import { artOf, bankOf, brandOf } from '../data';
 import { t, tx } from '../lib/i18n';
 import type { Text } from '../data/types';
 import type { Hit } from '../lib/rank';
@@ -16,7 +16,12 @@ export function BankMark({ id }: { id: string }) {
   const { logo } = bankOf(id), b = brandOf(id);
   return logo ? <span className="mark"><img src={'./' + logo} alt="" loading="lazy" /></span> : <span className="mono" style={{ '--b': b.color } as object} aria-hidden="true">{b.code}</span>;
 }
-export const Ext = ({ href, children, className }: { href: string; children: ReactNode; className?: string }) => <a href={href} className={className} target="_blank" rel="noopener">{children}</a>;
+/* A card in a list: the bank's own picture of it, or the bank's mark when no picture is published */
+export function CardMark({ id, bank }: { id: string; bank: string }) {
+  const a = artOf(id);
+  return <span className="pic">{a ? <img src={`./cards/s/${id}.webp`} width={a.w} height={a.h} className={a.w > a.h ? '' : 'tall'} alt="" loading="lazy" /> : <BankMark id={bank} />}</span>;
+}
+export const Ext = ({ children, ...a }: ComponentProps<'a'>) => <a {...a} target="_blank" rel="noopener">{children}</a>;
 export const List = ({ of, className }: { of: Text[]; className?: string }) => <ul className={className}>{of.map(x => <li key={x.az}>{tx(x)}</li>)}</ul>;
 export const Source = ({ i }: { i: { src: string; checked: string | null; bank: string; sourceType?: string } }) =>
   <p className="src">{t('Mənbə', 'Source')}: <Ext href={i.src}>{host(i.src)}</Ext>, {sourceLine(i)}. <Ext href={bankOf(i.bank).site}>{t('Bankın saytı', "Bank's website")}</Ext></p>;
@@ -31,9 +36,3 @@ export function Details({ h }: { h: Hit }) {
     <Source i={i} />
   </>;
 }
-export function Dialog({ onClose, className = '', children }: { onClose: () => void; className?: string; children: ReactNode }) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { const d = ref.current!; if (!d.open) d.showModal(); return () => d.close(); }, []);
-  return <dialog ref={ref} className={'flow ' + className} onClose={onClose} onClick={e => { if (e.target === ref.current) ref.current!.close(); }}>{children}</dialog>;
-}
-export const CloseButton = ({ onClick }: { onClick: () => void }) => <button type="button" className="close" onClick={onClick} aria-label={t('Bağla', 'Close')}><Icon n="x" /></button>;

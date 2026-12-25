@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { bankIndex, bankOf, brandOf, data } from '../data';
+import { bankIndex, bankOf, bigArt, brandOf, data, faceArt } from '../data';
 import { t, tx } from '../lib/i18n';
 import type { Hit } from '../lib/rank';
 import { keyFigure } from '../lib/words';
@@ -10,9 +10,12 @@ import { Icon } from './ui';
 const TRIES: [string, string][] = [['Yanacaq üçün debet kartı', 'A debit card for fuel'], ['5 min manat kredit, 2 illik', 'A 5,000 manat loan for 2 years'], ['10 min manatı 1 illik əmanətə qoymaq', 'Save 10,000 manat for 1 year'], ['Səyahət üçün kart', 'A card for travel']];
 const face = (b: string): Face => ({ name: bankOf(b).name, ...brandOf(b), kind: bankIndex(b) % 6, logo: bankOf(b).logo ? './' + bankOf(b).logo : null });
 
+/* Before a search: one card per bank, with the banks whose real card we can show in the middle */
+const firstHand: Face[] = data.banks.map(b => ({ ...face(b.id), art: faceArt(b.id) })).sort((a, b) => +!!b.art - +!!a.art).reduce<Face[]>((a, x, i) => i % 2 ? [...a, x] : [x, ...a], []);
+
 /* Best offer in the middle, the next ones to its right and left in turn */
 function hand(hits: Hit[]): Face[] {
-  const seen = new Set<string>(), list = hits.filter(h => !seen.has(h.item.bank) && seen.add(h.item.bank)).slice(0, 9).map((h, i) => { const k = keyFigure(h); return { ...face(h.item.bank), id: h.item.id, best: !i, fig: k?.[0], sub: k?.[1] }; });
+  const seen = new Set<string>(), list = hits.filter(h => !seen.has(h.item.bank) && seen.add(h.item.bank)).slice(0, 9).map((h, i) => { const k = keyFigure(h); return { ...face(h.item.bank), art: h.kind === 'card' ? bigArt(h.item.id) : null, id: h.item.id, best: !i, fig: k?.[0], sub: k?.[1] }; });
   return list.reduce<Face[]>((a, x, i) => i % 2 ? [...a, x] : [x, ...a], []);
 }
 
@@ -20,7 +23,7 @@ type Props = { text: string; asked: boolean; hits: Hit[]; loan: boolean; lang: s
 export function Hero({ text, asked, hits, loan, lang, hint, onAsk, onPick }: Props) {
   const [input, setInput] = useState(text), hero = useRef<HTMLElement>(null), above = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null), box = useRef<HTMLInputElement>(null);
   const fan = useRef<Fan | null>(null), pick = useRef(onPick); pick.current = onPick;
-  const cards = () => asked ? hand(hits) : data.banks.map(b => face(b.id)), latest = useRef(cards); latest.current = cards;
+  const cards = () => asked ? hand(hits) : firstHand, latest = useRef(cards); latest.current = cards;
   const voice = useVoice({ onText: setInput, onDone: s => { setInput(s); onAsk(s); }, onSound: () => fan.current?.stir(), onFail: () => box.current?.focus() });
 
   useEffect(() => setInput(text), [text]);

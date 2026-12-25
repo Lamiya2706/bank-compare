@@ -4,27 +4,21 @@
 --cobalt:light-dark(#1a37ea,#1a2fc4);--deep:light-dark(#0a1238,#0f1945);--accent:light-dark(#1a37ea,#9db0ff);--accent-2:light-dark(#1228b8,#bccaff);--on-accent:light-dark(#fff,#070c24);--on-mono:#fff;--tint:light-dark(#e9edff,#17225a);
 --bad:light-dark(#b3121f,#ff9aa2);--focus:light-dark(#1a37ea,#bccaff);--scrim:#050a24b8;--r-s:10px;--r-l:22px;--font:Onest,system-ui,sans-serif;--out:cubic-bezier(.23,1,.32,1);--on-deep:#fff;--on-deep-2:#d3dbf8;--gap:clamp(32px,6vw,96px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html,body{overflow-x:clip}html{scroll-behavior:smooth;scroll-padding-top:20px}
+/* Bare elements sit in a layer, so Chakra's recipes can style them. Everything with a class comes after both. */
+@layer reset,base,tokens,recipes;
+@layer base{*,*::before,*::after{box-sizing:border-box}*{min-width:0}button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}}
+html,body{overflow-x:clip}html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--font)}
 h1,h2{font-weight:700;letter-spacing:-.035em;text-wrap:balance}h1{line-height:1.02;margin:0}h2{font-size:clamp(30px,3.7vw,50px);line-height:1.06;margin:0 0 18px}h3{letter-spacing:-.015em}
 .skip{position:absolute;left:-999px;z-index:9;background:var(--paper);color:var(--ink);padding:12px}.skip:focus{left:8px;top:8px}
-nav{display:flex;align-items:center;gap:32px;padding:14px max(18px,4vw);position:relative;z-index:3}nav a{color:inherit;text-decoration:none;padding:10px 0}.links{display:flex;gap:30px;flex:1;font-weight:500}
-@media(hover:hover){.links a:hover{text-decoration:underline;text-underline-offset:6px}}
 .logo{font-weight:700;font-size:23px;letter-spacing:-.04em;margin:0}
-.lang{display:flex;margin-left:auto}.lang button{background:none;border:0;border-radius:var(--r-s);min-width:44px;min-height:44px;font-weight:500}.lang [aria-pressed=true]{font-weight:700;box-shadow:inset 0 0 0 1.5px currentColor}
 .band{padding:clamp(64px,8vw,120px) max(18px,4vw)}.in{max-width:1280px;margin-inline:auto}
 /* A bank's mark is a small card */
 .mono{width:38px;height:52px;border-radius:7px;place-items:start;padding:6px 0 0 6px;font-size:15px;line-height:1;letter-spacing:-.04em;background:linear-gradient(160deg,color-mix(in oklab,var(--b),#fff 14%),var(--b) 55%,color-mix(in oklab,var(--b),#000 34%))}
-.go{border-radius:999px;padding-inline:28px}.go:active{transform:scale(.97)}
-select,.field{font:600 17px var(--font);color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:var(--r-s);min-height:52px;padding:6px 14px;max-width:100%}
-.all{margin-top:24px;background:none;border:1.5px solid var(--ink);border-radius:999px;min-height:52px;padding:0 26px;font-weight:600}
-@media(hover:hover){.all:hover{background:var(--ink);color:var(--paper)}}
 .offer{background:var(--deep);color:var(--on-deep)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:var(--gap);align-items:start}.two p{max-width:50ch}.two>div:first-child p{font-size:19px;color:var(--on-deep-2)}
 #flow{background:var(--paper);color:var(--ink);border-radius:var(--r-l);padding:30px}
 #tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap);margin-top:28px}#tips article{border-top:1.5px solid var(--ink);padding:20px 0 36px}#tips h3{margin:0 0 8px;font-size:23px;line-height:1.2}#tips p{margin:0;max-width:58ch;color:var(--muted)}
 footer{background:var(--cobalt);color:var(--on-deep)}footer.band{padding-block:48px}footer .logo{font-size:clamp(44px,9vw,120px);line-height:1;margin-bottom:22px}footer p{max-width:74ch;margin-block:0}
 .weave{grid-template-columns:repeat(4,20px);gap:6px}.weave i{height:28px;border-radius:4px}.weave i:nth-child(n+5){display:none}
 .limit{letter-spacing:-.045em}
-@media(max-width:760px){nav{gap:14px}.links a:not(.keep){display:none}.links{justify-content:flex-end}.lang{margin:0}.two{grid-template-columns:minmax(0,1fr)}#flow{padding:22px 20px}#tips{grid-template-columns:minmax(0,1fr)}}
-dialog.flow{box-shadow:0 0 0 1px var(--rule),0 30px 80px #050a2466}
-.go:disabled{opacity:1;background:var(--rule);color:var(--ink);cursor:not-allowed}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}#flow{padding:22px 20px}#tips{grid-template-columns:minmax(0,1fr)}}
