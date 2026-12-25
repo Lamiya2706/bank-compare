@@ -47,7 +47,7 @@ export function Hero({ text, asked, hits, loan, lang, hint, onAsk, onPick }: Pro
         <button id="find" aria-label={t('Tap', 'Find')}><Icon n="search" />{t('Tap', 'Find')}</button>
       </form>
       <div className="reply">
-        <p id="say" role="status" className={best && !voice.message && !hint ? 'found' : ''}>{voice.message ?? hint ?? (best
+        <p id="say" role="status" className={best && (voice.on || !voice.message) && !hint ? 'found' : ''}>{voice.message ?? hint ?? (best
           ? <><span>{loan ? t('Ən aşağı faiz', 'Lowest rate') : t('Ən uyğunu', 'Best match')}: <b>{bankOf(best.item.bank).name}, {k ? k[0] : tx(best.item.name)}</b> {k?.[1]}</span> <a href="#results">{t(`${hits.length} təklifin hamısı`, hits.length === 1 ? 'See the offer' : `See all ${hits.length} offers`)}<Icon n="down" /></a></>
           : asked ? t('Bu şərtlərə uyğun təklif tapılmadı. Məbləği və ya müddəti dəyişin.', 'No offer fits these terms. Try another amount or term.')
           : t('Mikrofona basıb danışın və ya yazın.', 'Press the microphone and speak, or type.'))}</p>
