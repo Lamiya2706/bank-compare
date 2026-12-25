@@ -20,7 +20,7 @@ function Identity({ k, f, set, bad }: { k: string; f: Fields; set: (f: Fields) =
     {bad?.ok && <p className="err" id={k + '-ok-e'}>{t('Davam etmək üçün razılığınız lazımdır.', 'We need your consent to continue.')}</p>}
   </>;
 }
-const DemoNote = ({ fill }: { fill: () => void }) => <p className="demo">{t('Sınaq rejimi. Heç bir məlumat banka göndərilmir və saxlanmır, ona görə real FİN yazmayın.', 'Demo mode. Nothing is sent to a bank or stored, so please don’t type a real FIN.')} <button type="button" className="link" onClick={fill}>{t('Nümunə ilə doldur', 'Fill with sample data')}</button></p>;
+const DemoNote = ({ fill }: { fill: () => void }) => <p className="demo-box"><b>{t('Sınaq rejimi.', 'Demo mode.')}</b> {t('Heç bir məlumat banka göndərilmir və saxlanmır, ona görə real FİN yazmayın.', 'Nothing is sent to a bank or stored, so please don’t type a real FIN.')} <button type="button" className="link" onClick={fill}>{t('Nümunə ilə doldur', 'Fill with sample data')}</button></p>;
 const Busy = ({ children }: { children: string }) => <div className="busy" role="status"><span className="weave" aria-hidden="true"><i /><i /><i /><i /></span>{children}</div>;
 type Sum = { amount: number; term: number };
 const Sliders = ({ k, v, set, a, m }: { k: string; v: Sum; set: (v: Sum) => void; a: [number, number]; m: [number, number] }) => <div className="sum">
@@ -41,11 +41,12 @@ export function ApplyDialog({ to, me, onClose }: { to: ApplyTo; me: Person | nul
   }
   return <Dialog onClose={onClose}><form noValidate onSubmit={submit}><header><BankMark id={loan.bank} /><div><h2>{t(`${bank}: kredit müraciəti`, `Apply to ${bank}`)}</h2><p>{tx(loan.name)}</p></div><CloseButton onClick={onClose} /></header>
     <div className="body">{step === 'form' ? <>
+      {!me && <DemoNote fill={() => { setF(SAMPLE); setIncome('1200'); }} />}
       <Sliders k="ap" v={v} set={setV} a={a} m={m} /><p className="pay"><strong>{azn(monthly(v.amount, rate, v.term), 2)}</strong> <span>{t(`ayda, ${pct(rate)} ilə. Yekun faizi bank təyin edir.`, `a month at ${pct(rate)}. The bank sets your final rate.`)}</span></p>
       {me ? <p className="known"><Icon n="ok" /> {t('Kimliyiniz təsdiqlənib', 'Identity confirmed')}: {me.fin}, +994 {me.phone}</p> : <Identity k="ap" f={f} set={setF} bad={tried ? bad : null} />}
       <label htmlFor="ap-inc">{t('Aylıq rəsmi gəlir, ₼', 'Official monthly income, ₼')}<input id="ap-inc" inputMode="numeric" placeholder="1200" value={income} onChange={e => setIncome(e.target.value)} aria-invalid={tried && noIncome} aria-describedby="ap-inc-e" /></label>
       {tried && noIncome && <p className="err" id="ap-inc-e">{t('Gəliri rəqəmlə yazın, məsələn 1200.', 'Enter your income as a number, for example 1200.')}</p>}
-      {!me && <DemoNote fill={() => { setF(SAMPLE); setIncome('1200'); }} />}<button className="go">{t('Müraciəti göndər', 'Send application')}</button>
+      <button className="go">{t('Müraciəti göndər', 'Send application')}</button>
     </> : step === 'busy' ? <Busy>{t(`${bank} cavabı gözlənilir`, `Waiting for ${bank}`)}</Busy>
     : <div className="done" role="status"><Icon n="ok" /><h3>{t('Müraciət qəbul edildi', 'Application received')}</h3><p>{t(`${azn(v.amount)}, ${months(v.term)}. ${bank} yekun qərarı SMS ilə bildirəcək.`, `${azn(v.amount)} over ${months(v.term)}. ${bank} will text you its final decision.`)}</p>
       <p className="demo">{t('Bu, nümunə cavabdır: banka heç nə göndərilməyib. İstinad', 'This is a sample reply: nothing was sent to the bank. Reference')}: {step.ref}</p><button type="button" className="go" ref={done} onClick={onClose}>{t('Bağla', 'Close')}</button></div>}
@@ -72,5 +73,5 @@ export function PreApproved({ me, setMe, onApply }: { me: Person | null; setMe: 
   if (demo) return busy ? <div className="flow-in"><Busy>{t('Banklardan təkliflər toplanır', 'Collecting offers from the banks')}</Busy></div> : <form className="flow-in" noValidate onSubmit={confirm}><h3>{t('SMS kodu yazın', 'Enter the SMS code')}</h3><p>{t(`+994 ${phone} nömrəsinə göndərildi.`, `Sent to +994 ${phone}.`)}</p>
     <label htmlFor="of-code">{t('4 rəqəmli kod', '4-digit code')}<input id="of-code" ref={codeBox} inputMode="numeric" maxLength={4} autoComplete="one-time-code" value={code} onChange={e => { setCode(e.target.value); setBadCode(false); }} aria-invalid={badCode} aria-describedby="of-code-e" /></label>{badCode && <p className="err" id="of-code-e">{t('Kod uyğun gəlmir. Yenidən yoxlayın.', 'That code doesn’t match. Check it again.')}</p>}
     <button className="go">{t('Təsdiqlə', 'Confirm')}</button><p className="demo">{t('Sınaq rejimi, SMS göndərilmir. Kod', 'Demo mode, no SMS is sent. The code is')}: {demo} <button type="button" className="link" onClick={start}>{t('Nömrəni dəyiş', 'Change number')}</button></p></form>;
-  return <form className="flow-in" noValidate onSubmit={identify}><Identity k="of" f={f} set={setF} bad={tried ? bad : null} /><button className="go" disabled={busy}>{busy ? t('Kod göndərilir', 'Sending code') : t('Təklifimi göstər', 'Show my offer')}</button><DemoNote fill={() => setF(SAMPLE)} /></form>;
+  return <form className="flow-in" noValidate onSubmit={identify}><DemoNote fill={() => setF(SAMPLE)} /><Identity k="of" f={f} set={setF} bad={tried ? bad : null} /><button className="go" disabled={busy}>{busy ? t('Kod göndərilir', 'Sending code') : t('Təklifimi göstər', 'Show my offer')}</button></form>;
 }

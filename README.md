@@ -10,6 +10,10 @@ Compares cards, deposits and loans from the banks of Azerbaijan by what a custom
     npm run check-data   # validates src/data/banks-data.json
     npm run build        # static site in dist/, any static host can serve it
 
+## Deploy
+
+Every push to `main` runs the tests and puts the site on GitHub Pages (`.github/workflows/pages.yml`).
+
 ## What is real and what is simulated
 
 - Products come from `src/data/banks-data.json`. Every item has a source link and the date it was checked. `null` means the source doesn't state the value, and the site says so instead of showing 0.
